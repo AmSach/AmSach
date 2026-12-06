@@ -1,323 +1,290 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dossier-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/dossier-light.svg" />
-  <img alt="Aman Sachan Technical Engineering Dossier" src="./assets/dossier-dark.svg" width="100%" />
+  <img alt="Aman Sachan Public Systems & OSS Index" src="./assets/dossier-dark.svg" width="100%" />
 </picture>
 
 <p align="center">
-  <a href="https://amsach.github.io/"><img src="https://img.shields.io/badge/Interactive%20Ranked%20Index-amsach.github.io-10B981?style=for-the-badge" alt="Interactive Ranked Index" /></a>
-  <a href="https://amsach.github.io/maple/"><img src="https://img.shields.io/badge/MAPLE%20Research-amsach.github.io%2Fmaple-F59E0B?style=for-the-badge" alt="MAPLE Research Site" /></a>
-  <a href="https://amsach.github.io/amsach-portfolio/"><img src="https://img.shields.io/badge/Terminal%20Portfolio-Neovim%20Edition-1E293B?style=for-the-badge" alt="Neovim Portfolio" /></a>
+  <a href="https://amsach.github.io/"><img src="https://img.shields.io/badge/Neovim%20Portfolio-amsach.github.io-10B981?style=for-the-badge" alt="Neovim Portfolio" /></a>
+  <a href="https://amsach.github.io/maple/"><img src="https://img.shields.io/badge/MAPLE%20Research-amsach.github.io%2Fmaple-F59E0B?style=for-the-badge" alt="MAPLE Research" /></a>
   <a href="https://huggingface.co/AmSach"><img src="https://img.shields.io/badge/HuggingFace-AmSach-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace" /></a>
   <a href="https://scholar.google.com/citations?user=dfgiWLYAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-Aman%20Sachan-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="https://doi.org/10.5281/zenodo.24344372"><img src="https://img.shields.io/badge/Zenodo%20DOI-10.5281%2Fzenodo.24344372-0284C7?style=for-the-badge" alt="Zenodo DOI" /></a>
+  <a href="https://kaggle.com/amansachan"><img src="https://img.shields.io/badge/Kaggle-AmSach-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="mailto:amansachan92905@gmail.com"><img src="https://img.shields.io/badge/Email-amansachan92905%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-Independent systems researcher and BBA (Business Analytics) scholar at IIFT Kakinada building sub-2-BPW MoE LLM compression (`MAPLE`), SIMD lossless range coders (`middleout-lattice`), C++20 low-latency trading engines, ROS2 autonomous navigation, and game-theoretic decision architectures.
+I build things that usually refuse to fit where I run them: 35B MoE models inside a 6 GB laptop GPU (**MAPLE** + consolidated `qwen4/`), C++/SIMD range coders beating Zstd L22 (**middleout-lattice**), 100ms ROS2 voxel SLAM on Jetsons (**voxelnav**), C++20 arbitrage engines, continuous meaning field transformers, and space contingency simulators (**DefSpace**, iDEX PRIME X #9).
 
-This profile indexes and ranks **all 123 non-fork repositories** (118 public, 5 private architectural summaries) plus **59 merged upstream open-source pull requests across 53 repositories** and **65 active open PRs** on the deterministic **TCS-100 Rubric**. For searchable axis filters, interactive comparison charts, and per-repo breakdown drawers, open the full dossier at **[amsach.github.io](https://amsach.github.io/)**.
-
----
-
-## TCS-100 Complexity & Soundness Rubric
-
-Every non-fork repository is scored transparently across five engineering axes (`0 to 100`) verified from source trees, commit history, test harnesses, and empirical benchmarks:
-
-| Axis | Weight | What It Measures |
-|:---|:---:|:---|
-| **Algorithmic & Mathematical Depth** | `30` | Custom entropy/range coding, tensor binary surgery, Neural ODEs, Causal ML, Level-k QRE, lock-free orderbooks, SLAM, DSP |
-| **Systems & Architectural Surface** | `25` | C++20/CUDA/Win32, ROS2/Jetson latency constraints, Qt6 native apps, Redis/MCP agent kernels, WebGPU, Cloudflare Durable Objects |
-| **Engineering Soundness & Rigor** | `25` | Unit/integration test suites, CI workflows, McNemar/Weissman/contamination ablations, strict API contracts, reproducibility |
-| **Zero-Abstraction Independence** | `10` | Pure C++ or zero-dependency stdlib implementations avoiding opaque wrapper frameworks or cloud lock-in |
-| **Validation, Scale & Maturity** | `10` | Iteration depth, GitHub stars, DOIs (Zenodo/Kaggle), published weights, live Vercel/desktop binaries |
-
-**Tier Distribution across 123 Repositories:** `S (85-100): 17` | `A (75-84): 33` | `B (60-74): 50` | `C (35-59): 18` | `D (0-34): 5`
+**117 public repos** · **59 merged upstream PRs** across 53 repos · **65 active open PRs** · **1083 contributions this year**. Ranked hardest-first below by technical complexity, architectural depth, and working benchmarks. Browse the full interactive Neovim portfolio at **[amsach.github.io](https://amsach.github.io/)**.
 
 ---
 
-## Tier S: Frontier Systems & Flagship Research (`#1 - #17`, Score 85-100)
+## Upstream Open Source (Sorted by Repo Scale)
 
-| Rank | Score | Repository | Domain | Stack | Engineering Architecture & Verified Evidence |
-|:---:|:---:|:---|:---|:---:|:---|
-| **#1** | `100` (S) | [**maple**](https://github.com/AmSach/maple) | AI & Model Compression | `Python` | 65 stars | Zenodo + Kaggle DOIs | Show HN #50463281 | llama.cpp #31894. Manifold-Activated Pruning of Latent Experts for MoE LLMs. Profiles forward-pass router activations and physically slices GGUF tensor rows so Gemma 4 26B (4.75 GB), DeepSeek-Coder-V2-Lite (4.83 GB), Inkling 2 Mini (4.85 GB), and Qwen4-35B-A3B run in 6 GB laptop VRAM at 41.5 to 101.0 tok/s. |
-| **#2** | `96` (S) | [**middleout-lattice**](https://github.com/AmSach/middleout-lattice) ([Live](https://middleout-lattice-mocha.vercel.app)) | Low-Level C++, Graphics & Engines | `C++` | C++ Engine | Weissman 7.18 on 3D meshes | 142.8 MB/s enc / 378.7 MB/s dec. Hybrid SIMD-accelerated context-mixing lossless compressor with WaveRC-2 dual-lane division-free range coding and Linear SA-IS suffix sorting. Beats Zstd L22, Brotli L11, Bzip2, and LZMA across text, binaries, and 3D float meshes. |
-| **#3** | `95` (S) | [**qwen4-maple**](https://github.com/AmSach/qwen4-maple) | AI & Model Compression | `Python` | 256->128/88 Experts | 0-Contamination Audited | 75.0% MMLU / 94.0% ARC-C. MAPLE sub-8 GB and sub-6 GB pruning for 40-layer Qwen4-35B-A3B with Engram Per-Layer Embeddings. Streams the 11.52 GB PLE shard via mmap while running pruned trunks on a 6 GB RTX 4050 with zero 8-gram test contamination. |
-| **#4** | `93` (S) | **bais-a1-a2-engine** *(Private)* | Quantitative Finance & Causal ML | `Python` | Private Engine | PyTorch PLRTabResNet + Mamba-Hawkes + CausalForestDML | 14 Datasets. Leak-free multi-stage B2B decision engine combining 2-hop APPNP OrgPowerNet and Heider balance-theory graphs, Selective Mamba-CfC + Neural Hawkes intent survival, and EconML CausalForestDML / DR-Learner / R-Learner policy trees. |
-| **#5** | `92` (S) | **middleout-lattice-internal** *(Private)* | Low-Level C++, Graphics & Engines | `C++` | Private R&D | 1.04 MB C++ + CMake | SIMD WaveRC-2 + Neural Weight Codec. Internal R&D core for Middleout-Lattice targeting ML model weights, JSON, and binary archives with SIMD vectorization, CMake builds, and automated production benchmark leaderboards. |
-| **#6** | `92` (S) | **buyer-acquisition-suite** *(Private)* | Quantitative Finance & Causal ML | `Python` | Private Suite | 50 Algorithms / 8 Modules | FastAPI + Docker + Verification Harness. Multiplayer B2B revenue game-theory suite organizing 50 algorithms across committee IRL, Level-k QRE competitor simulation, Kamenica-Gentzkow Bayesian persuasion, DP-SGD federated learning, Thompson Whittle bandits, and bitemporal XBRL provenance. |
-| **#7** | `91` (S) | [**decision-analytics-engine**](https://github.com/AmSach/decision-analytics-engine) | Quantitative Finance & Causal ML | `Python` | CI Verified | 51 Passed Tests | PySide6 Qt6 + Standalone EXE | 20+ Econometric Engines. Boardroom decision workbench combining Double ML elasticity, Level-k QRE pricing defense, Ostrom commons CAC kill-gates, Perron-Frobenius attribution, Abadie synthetic control, Markowitz QP, and Cholesky CFaR on a reactive PySide6 spreadsheet and DAG canvas. |
-| **#8** | `90` (S) | [**latency-engine**](https://github.com/AmSach/latency-engine) | Quantitative Finance & Causal ML | `Python` | C++20 + CMake + AsyncIO | Lockless Ring Buffers | L2 Slippage Model. Hybrid C++20 and AsyncIO Python statistical arbitrage engine executing zero-allocation orderbook calculations over lock-free ring buffers for triangular arbitrage and delta-neutral perpetual funding capture. |
-| **#9** | `89` (S) | [**voxelnav**](https://github.com/AmSach/voxelnav) | Autonomous Robotics, Embedded & DSP | `C++` | 26 stars | C++ + ROS2 + CMake | <100ms Jetson Nano Latency. Real-time semantic 3D voxel mapping plugin for ROS2 autonomous robots, converting depth and LiDAR point clouds into Nav2 costmaps within a 100ms edge latency budget on Jetson Nano. |
-| **#10** | `89` (S) | [**alphadesk-quant**](https://github.com/AmSach/alphadesk-quant) | Quantitative Finance & Causal ML | `Python` | PySide6 Qt6 + Custom C++ fast_quant.dll + PyTorch DQN | US & NSE/BSE. Quantitative workstation uniting a native C++ pricing library, PyTorch DQN and intraday actor-critic checkpoints, SEC Form 4 and NSE insider cluster radar, Whisper + FinBERT earnings-call stress scorer, Black-Scholes Greeks, and walk-forward validation. |
-| **#11** | `88` (S) | [**CMF-Infinity**](https://github.com/AmSach/CMF-Infinity) | AI & Model Compression | `Python` | 148 Commits | PyTorch + C++/CUDA Extension | Paper + LaTeX Draft. Continuous Meaning Field experimental language architecture replacing quadratic attention with dilated temporal CNN context encoders and adaptive Neural ODE latent trajectory integration (dz/dt = F_theta(z, c, t)). |
-| **#12** | `87` (S) | [**excel-node-engine**](https://github.com/AmSach/excel-node-engine) | Quantitative Finance & Causal ML | `Python` | PySide6 Qt6 | Virtualized Grid + Visual DAG Pipeline | Standalone EXE. Native Qt6 node-spreadsheet engine fusing a virtualized Excel grid with an interactive topological DAG execution canvas and 10 embedded quantitative decision models. |
-| **#13** | `86` (S) | [**sos**](https://github.com/AmSach/sos) ([Live](https://mumega.com/labs/sos)) | Full-Stack Products, Agents & Infra | `Python` | 65 Commits | 39MB Multi-Runtime Agent OS | MCP + Redis Bus + Python/TS. Sovereign Operating System: local-first coordination kernel enabling heterogeneous AI runtimes to share authenticated MCP tools, a Redis message bus, agent inboxes, task queues, and wake hooks. |
-| **#14** | `86` (S) | [**attempt-3d-engine**](https://github.com/AmSach/attempt-3d-engine) | Low-Level C++, Graphics & Engines | `C++` | Pure C++ | 400KB Standalone EXE | Zero External Frameworks. From-scratch 3D software rasterizer and zombie survival FPS in raw Win32/C++ featuring perspective texture mapping, Z-buffering, Wavefront OBJ loading, vehicle suspension physics, AI state machines, and 3D spatial audio. |
-| **#15** | `85` (S) | [**kvquant**](https://github.com/AmSach/kvquant) | AI & Model Compression | `Python` | 7 stars | Drop-In KV Cache Quantization | Tested Python Package. Drop-in key/value tensor cache compressor enabling extended context windows for local LLM inference on consumer memory budgets without exploding host RAM. |
-| **#16** | `85` (S) | [**GhostPilot**](https://github.com/AmSach/GhostPilot) | Autonomous Robotics, Embedded & DSP | `Python` | 6 stars | ROS2 + VINS-Mono SLAM + Nav2 + LLM Mission Parser. Visual-inertial SLAM and agentic mission-parsing navigation stack enabling autonomous indoor and jammed-airspace drone flight without GPS fixes, complete with mock ROS2 test simulator and technical paper. |
-| **#17** | `85` (S) | [**kernelweave**](https://github.com/AmSach/kernelweave) ([Live](https://amansachan.github.io/kernelweave)) | AI & Model Compression | `Python` | 121 Commits | Zero-Dep Core | Trace-to-Kernel Compiler + LaTeX Paper. Neuro-symbolic skill compiler that captures repeated LLM agent execution traces, distills typed preconditions/postconditions into verified routing kernels, and enforces regression gates against hallucination. |
+### Merged Upstream PRs (`59` Merged across `53` Repos)
 
----
+| Repo Stars | Upstream Repository | PR | Status | Fix / Contribution |
+|:---:|:---|:---:|:---:|:---|
+| **201.4k★** | [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow) | [#117023](https://github.com/tensorflow/tensorflow/pull/117023) | `MERGED` | fix math_ops: use float64 for complex_abs in sign() to avoid underflow for small inputs |
+| **20.9k★** | [`Chuyu-Team/Dism-Multi-language`](https://github.com/Chuyu-Team/Dism-Multi-language) | [#1185](https://github.com/Chuyu-Team/Dism-Multi-language/pull/1185) | `MERGED` | fix: correct 4 English typos in en.xml (issue #1184) |
+| **3.9k★** | [`autokey/autokey`](https://github.com/autokey/autokey) | [#1168](https://github.com/autokey/autokey/pull/1168) | `MERGED` | fix: remove leftover debug print() calls in UnityLauncher.rebuild_menu |
+| **3.3k★** | [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | [#72](https://github.com/openags/paper-search-mcp/pull/72) | `MERGED` | fix: handle None fieldsOfStudy in Semantic Scholar parser |
+| **3.3k★** | [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | [#85](https://github.com/openags/paper-search-mcp/pull/85) | `MERGED` | fix: replace bare except: with except Exception: in iacr.py |
+| **2.6k★** | [`thepowersgang/mrustc`](https://github.com/thepowersgang/mrustc) | [#413](https://github.com/thepowersgang/mrustc/pull/413) | `MERGED` | fix(scripts): use RuntimeError instead of bare string in demangle.py |
+| **2.2k★** | [`bugsink/bugsink`](https://github.com/bugsink/bugsink) | [#382](https://github.com/bugsink/bugsink/pull/382) | `MERGED` | fix: prevent module name overlap with version using break-words and flex-wrap |
+| **1.9k★** | [`HuangOwen/Awesome-LLM-Compression`](https://github.com/HuangOwen/Awesome-LLM-Compression) | [#196](https://github.com/HuangOwen/Awesome-LLM-Compression/pull/196) | `MERGED` | Add MAPLE (Structural MoE Compression Framework) |
+| **1.4k★** | [`wustho/epr`](https://github.com/wustho/epr) | [#70](https://github.com/wustho/epr/pull/70) | `MERGED` | fix: use raw strings for regex patterns with escaped brackets |
+| **1.1k★** | [`stravo1/obsidian-gdrive-sync`](https://github.com/stravo1/obsidian-gdrive-sync) | [#100](https://github.com/stravo1/obsidian-gdrive-sync/pull/100) | `MERGED` | fix: remove debug console.log statements from main.ts |
+| **1.0k★** | [`dscalzi/HeliosLauncher`](https://github.com/dscalzi/HeliosLauncher) | [#395](https://github.com/dscalzi/HeliosLauncher/pull/395) | `MERGED` | fix: correct operator precedence in _resolveModuleLibraries |
+| **945★** | [`TheDeathDragon/LiveTranslate`](https://github.com/TheDeathDragon/LiveTranslate) | [#22](https://github.com/TheDeathDragon/LiveTranslate/pull/22) | `MERGED` | fix: validate existing venv before reusing it (issue #18) |
+| **724★** | [`briehq/brie-extension`](https://github.com/briehq/brie-extension) | [#289](https://github.com/briehq/brie-extension/pull/289) | `MERGED` | fix: remove debug console.log from rewind-player |
+| **710★** | [`danielfm/pybreaker`](https://github.com/danielfm/pybreaker) | [#106](https://github.com/danielfm/pybreaker/pull/106) | `MERGED` | fix: replace Python 2 print statement with print() in README |
+| **532★** | [`vutran1710/PyrateLimiter`](https://github.com/vutran1710/PyrateLimiter) | [#280](https://github.com/vutran1710/PyrateLimiter/pull/280) | `MERGED` | fix: add close() method to avoid ResourceWarning about unclosed transports |
 
-## Upstream Open-Source Engineering (59 Merged PRs across 53 Repos)
+### Notable Active Open PRs (`65` Open Upstream) & Discussions
 
-Only verified **MERGED** pull requests are counted toward the merged ledger below. Open and closed upstream submissions are separated explicitly for epistemic accuracy.
-
-### Highlighted Merged Upstream Contributions
-
-| Upstream Repository | PR | Status | Engineering Fix |
-|:---|:---:|:---:|:---|
-| [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow) | [#117023](https://github.com/tensorflow/tensorflow/pull/117023) | `MERGED` | fix math_ops: use float64 for complex_abs in sign() to avoid underflow for small inputs |
-| [`Chuyu-Team/Dism-Multi-language`](https://github.com/Chuyu-Team/Dism-Multi-language) | [#1185](https://github.com/Chuyu-Team/Dism-Multi-language/pull/1185) | `MERGED` | fix: correct 4 English typos in en.xml (issue #1184) |
-| [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | [#85](https://github.com/openags/paper-search-mcp/pull/85) | `MERGED` | fix: replace bare except with except Exception in iacr.py |
-| [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | [#72](https://github.com/openags/paper-search-mcp/pull/72) | `MERGED` | fix: handle None fieldsOfStudy in Semantic Scholar parser |
-| [`bugsink/bugsink`](https://github.com/bugsink/bugsink) | [#382](https://github.com/bugsink/bugsink/pull/382) | `MERGED` | fix: prevent module name overlap with version using break-words and flex-wrap |
-| [`kaanozhan/Frame`](https://github.com/kaanozhan/Frame) | [#58](https://github.com/kaanozhan/Frame/pull/58) | `MERGED` | fix: XSS in markdown preview + plugin install command |
-| [`github/annotated-logger`](https://github.com/github/annotated-logger) | [#141](https://github.com/github/annotated-logger/pull/141) | `MERGED` | fix: correct post_call TypeVar in annotate_logs overload + docstring typos |
-| [`thepowersgang/mrustc`](https://github.com/thepowersgang/mrustc) | [#413](https://github.com/thepowersgang/mrustc/pull/413) | `MERGED` | fix(scripts): use RuntimeError instead of bare string in demangle.py |
-| [`autokey/autokey`](https://github.com/autokey/autokey) | [#1168](https://github.com/autokey/autokey/pull/1168) | `MERGED` | fix: remove leftover debug print() calls in UnityLauncher.rebuild_menu |
-| [`multiformats/py-multihash`](https://github.com/multiformats/py-multihash) | [#59](https://github.com/multiformats/py-multihash/pull/59) | `MERGED` | fix: correct broken format string in decode() TypeError message |
-| [`beeware/bugjar`](https://github.com/beeware/bugjar) | [#36](https://github.com/beeware/bugjar/pull/36) | `MERGED` | fix: respect -p/--port option in both main.py and net.py |
-| [`projectdiscovery/utils`](https://github.com/projectdiscovery/utils) | [#744](https://github.com/projectdiscovery/utils/pull/744) | `MERGED` | fix: use correct env var names in memguardian init |
-| [`vutran1710/PyrateLimiter`](https://github.com/vutran1710/PyrateLimiter) | [#280](https://github.com/vutran1710/PyrateLimiter/pull/280) | `MERGED` | fix: add close() method to avoid ResourceWarning about unclosed transports |
-| [`HuangOwen/Awesome-LLM-Compression`](https://github.com/HuangOwen/Awesome-LLM-Compression) | [#196](https://github.com/HuangOwen/Awesome-LLM-Compression/pull/196) | `MERGED` | Add MAPLE (Structural MoE Compression Framework) |
-| [`inference-gateway/infer-action`](https://github.com/inference-gateway/infer-action) | [#100](https://github.com/inference-gateway/infer-action/pull/100) | `MERGED` | fix(recover): retry push after pull --rebase on non-fast-forward rejection |
-| [`rmartin16/qbittorrent-api`](https://github.com/rmartin16/qbittorrent-api) | [#628](https://github.com/rmartin16/qbittorrent-api/pull/628) | `MERGED` | fix: correct copy-paste docstring error in rss_move_item |
-
-### Selected Active Open PRs & Community Showcases (65 Open Upstream PRs)
-
-| Upstream Repository | Ref | Status | Engineering Contribution |
-|:---|:---:|:---:|:---|
-| [`microsoft/vscode`](https://github.com/microsoft/vscode) | [#313804](https://github.com/microsoft/vscode/pull/313804) | `OPEN` | fix chat: skip fragment-only markdown links to avoid false 'File not found' warnings |
-| [`golang/tools`](https://github.com/golang/tools) | [#645](https://github.com/golang/tools/pull/645) | `OPEN` | gopls: prevent crash in ExtractToNewFile when bounds are invalid |
-| [`semgrep/semgrep`](https://github.com/semgrep/semgrep) | [#11670](https://github.com/semgrep/semgrep/pull/11670) | `OPEN` | Add Go SQL injection rule for GORM Raw + query.Get + fmt.Sprintf |
-| [`airbnb/lottie-web`](https://github.com/airbnb/lottie-web) | [#3203](https://github.com/airbnb/lottie-web/pull/3203) | `OPEN` | fix: add null check for process in DataManager worker onmessage handler |
-| [`huggingface/lighteval`](https://github.com/huggingface/lighteval) | [#1236](https://github.com/huggingface/lighteval/pull/1236) | `OPEN` | fix: prevent IndexError in Doc.get_golds() for out-of-bounds gold_index |
-| [`nteract/papermill`](https://github.com/nteract/papermill) | [#879](https://github.com/nteract/papermill/pull/879) | `OPEN` | fix: parse parameter strings containing '=' |
-| [`mozilla/bugbot`](https://github.com/mozilla/bugbot) | [#2901](https://github.com/mozilla/bugbot/pull/2901) | `OPEN` | fix: guard against KeyError in get_priority_change_date by using .get() |
-| [`ggml-org/llama.cpp`](https://github.com/ggml-org/llama.cpp) | [#31894](https://github.com/ggml-org/llama.cpp/discussions/31894) | `SHOWCASE` | MAPLE Sub-5GB Gemma 4 26B & DeepSeek-V2-Lite In-VRAM Showcase Discussion |
+| Repo Stars | Upstream Repository | PR | Status | Fix / Contribution |
+|:---:|:---|:---:|:---:|:---|
+| **195.5k★** | [`microsoft/vscode`](https://github.com/microsoft/vscode) | [#313804](https://github.com/microsoft/vscode/pull/313804) | `OPEN` | fix chat: skip fragment-only markdown links to avoid false 'File not found' warnings |
+| **32.8k★** | [`airbnb/lottie-web`](https://github.com/airbnb/lottie-web) | [#3203](https://github.com/airbnb/lottie-web/pull/3203) | `OPEN` | fix: add null check for process in DataManager worker onmessage handler |
+| **18.2k★** | [`semgrep/semgrep`](https://github.com/semgrep/semgrep) | [#11670](https://github.com/semgrep/semgrep/pull/11670) | `OPEN` | Add Go SQL injection rule for GORM Raw + query.Get + fmt.Sprintf |
+| **8.0k★** | [`golang/tools`](https://github.com/golang/tools) | [#645](https://github.com/golang/tools/pull/645) | `OPEN` | gopls: prevent crash in ExtractToNewFile when bounds are invalid |
+| **6.5k★** | [`nteract/papermill`](https://github.com/nteract/papermill) | [#879](https://github.com/nteract/papermill/pull/879) | `OPEN` | fix: parse parameter strings containing '=' |
+| **3.1k★** | [`rafska/awesome-local-llm`](https://github.com/rafska/awesome-local-llm) | [#378](https://github.com/rafska/awesome-local-llm/pull/378) | `OPEN` | Add MAPLE (MoE Pruning for Consumer GPUs) |
+| **2.6k★** | [`huggingface/lighteval`](https://github.com/huggingface/lighteval) | [#1236](https://github.com/huggingface/lighteval/pull/1236) | `OPEN` | fix: prevent IndexError in Doc.get_golds() for out-of-bounds gold_index |
+| **1.3k★** | [`XueFuzhao/awesome-mixture-of-experts`](https://github.com/XueFuzhao/awesome-mixture-of-experts) | [#17](https://github.com/XueFuzhao/awesome-mixture-of-experts/pull/17) | `OPEN` | Add MAPLE: Manifold-Activated Pruning of Latent Experts for Sub-2-BPW Mixture-of-Experts Language Models |
+| **1.0k★** | [`pydot/pydot`](https://github.com/pydot/pydot) | [#552](https://github.com/pydot/pydot/pull/552) | `OPEN` | fix: correctly split port from quoted Node ids (closes #489) |
+| **994★** | [`kartograph/kartograph.py`](https://github.com/kartograph/kartograph.py) | [#131](https://github.com/kartograph/kartograph.py/pull/131) | `OPEN` | fix: replace bare except with specific exceptions in options.py |
+| **681★** | [`pompelmi/pompelmi`](https://github.com/pompelmi/pompelmi) | [#191](https://github.com/pompelmi/pompelmi/pull/191) | `OPEN` | fix: expose types via the exports map so TS consumers can resolve them (#190) |
+| **681★** | [`pompelmi/pompelmi`](https://github.com/pompelmi/pompelmi) | [#192](https://github.com/pompelmi/pompelmi/pull/192) | `OPEN` | fix(ClamdScanner): strip null terminator from clamd response (#189) |
+| **100k+★** | [`ggml-org/llama.cpp`](https://github.com/ggml-org/llama.cpp) | [#31894](https://github.com/ggml-org/llama.cpp/discussions/31894) | `SHOWCASE` | MAPLE Sub-5GB Gemma 4 26B & DeepSeek-V2-Lite In-VRAM Inference Discussion |
 
 <details>
-<summary><strong>Expand Full Ledger of All 59 Merged Upstream PRs</strong></summary>
+<summary><strong>See all 59 merged upstream PRs (sorted by repo stars)</strong></summary>
 
-| # | Upstream Repository | PR | Title |
-|:---:|:---|:---:|:---|
-| 1 | [`HuangOwen/Awesome-LLM-Compression`](https://github.com/HuangOwen/Awesome-LLM-Compression) | [196](https://github.com/HuangOwen/Awesome-LLM-Compression/pull/196) | Add MAPLE (Structural MoE Compression Framework) |
-| 2 | [`xcc-zach/xtalk`](https://github.com/xcc-zach/xtalk) | [67](https://github.com/xcc-zach/xtalk/pull/67) | fix: use modern Starlette TemplateResponse signature in sample app |
-| 3 | [`multiformats/py-multihash`](https://github.com/multiformats/py-multihash) | [59](https://github.com/multiformats/py-multihash/pull/59) | fix: correct broken format string in decode() TypeError message |
-| 4 | [`LunchBox951/Plex-Management`](https://github.com/LunchBox951/Plex-Management) | [20](https://github.com/LunchBox951/Plex-Management/pull/20) | fix(grab): reset stale progress and seed_ratio when reusing a terminal row (closes #16) |
-| 5 | [`autokey/autokey`](https://github.com/autokey/autokey) | [1168](https://github.com/autokey/autokey/pull/1168) | fix: remove leftover debug print() calls in UnityLauncher.rebuild_menu |
-| 6 | [`ryanfroese/homebridge-smartcielo`](https://github.com/ryanfroese/homebridge-smartcielo) | [11](https://github.com/ryanfroese/homebridge-smartcielo/pull/11) | fix: prevent UnhandledPromiseRejection from crashing the child bridge (#10) |
-| 7 | [`jweber93/tv-calibration`](https://github.com/jweber93/tv-calibration) | [356](https://github.com/jweber93/tv-calibration/pull/356) | fix: show every predicted setting's reason and collapse AI Assistant by default |
-| 8 | [`brufino/paint_by_numbers`](https://github.com/brufino/paint_by_numbers) | [2](https://github.com/brufino/paint_by_numbers/pull/2) | fix: convert set to list before random.sample in segmentation loop |
-| 9 | [`AkashNegi1/CreatorLensAI`](https://github.com/AkashNegi1/CreatorLensAI) | [5](https://github.com/AkashNegi1/CreatorLensAI/pull/5) | fix(rag): tolerate LLM citation drift in parseChunkCitations |
-| 10 | [`Saigesp/json-translate`](https://github.com/Saigesp/json-translate) | [42](https://github.com/Saigesp/json-translate/pull/42) | fix: correct specifig typo to specific in docstrings |
-| 11 | [`Adya84/ha-world-cup-2026`](https://github.com/Adya84/ha-world-cup-2026) | [81](https://github.com/Adya84/ha-world-cup-2026/pull/81) | fix(coordinator): update met.no User-Agent to current manifest version |
-| 12 | [`cneud/alto-tools`](https://github.com/cneud/alto-tools) | [31](https://github.com/cneud/alto-tools/pull/31) | fix: handle ET.ParseError and unknown namespace in alto_parse |
-| 13 | [`danielfm/pybreaker`](https://github.com/danielfm/pybreaker) | [106](https://github.com/danielfm/pybreaker/pull/106) | fix: replace Python 2 print statement with print() in README |
-| 14 | [`Adya84/ha-world-cup-2026`](https://github.com/Adya84/ha-world-cup-2026) | [78](https://github.com/Adya84/ha-world-cup-2026/pull/78) | fix(sensor): handle missing/None score dict in full_time_score |
-| 15 | [`github/annotated-logger`](https://github.com/github/annotated-logger) | [141](https://github.com/github/annotated-logger/pull/141) | fix: correct post_call TypeVar in annotate_logs overload + docstring typos |
-| 16 | [`sulthonzh/git-bulk`](https://github.com/sulthonzh/git-bulk) | [8](https://github.com/sulthonzh/git-bulk/pull/8) | fix: include root directory itself in repo discovery |
-| 17 | [`Young-TW/yush`](https://github.com/Young-TW/yush) | [48](https://github.com/Young-TW/yush/pull/48) | fix(shell): decode waitpid() status in exec_file (issue #40) |
-| 18 | [`dwdyer/familytree`](https://github.com/dwdyer/familytree) | [72](https://github.com/dwdyer/familytree/pull/72) | fix: replace print(e) with logger.exception in Location.save |
-| 19 | [`thepowersgang/mrustc`](https://github.com/thepowersgang/mrustc) | [413](https://github.com/thepowersgang/mrustc/pull/413) | fix(scripts): use RuntimeError instead of bare string in demangle.py |
-| 20 | [`inference-gateway/infer-action`](https://github.com/inference-gateway/infer-action) | [100](https://github.com/inference-gateway/infer-action/pull/100) | fix(recover): retry push after pull --rebase on non-fast-forward rejection |
-| 21 | [`Saigesp/json-translate`](https://github.com/Saigesp/json-translate) | [41](https://github.com/Saigesp/json-translate/pull/41) | fix: rename DEELP_SUPPORTED_LANGS typo to DEEPL_SUPPORTED_LANGS |
-| 22 | [`juanmanueldaza/linkedin2md`](https://github.com/juanmanueldaza/linkedin2md) | [44](https://github.com/juanmanueldaza/linkedin2md/pull/44) | fix: escape pipe and newline in markdown table cells (#40) |
-| 23 | [`KTS-o7/better_bing_image_downloader`](https://github.com/KTS-o7/better_bing_image_downloader) | [35](https://github.com/KTS-o7/better_bing_image_downloader/pull/35) | fix: include manifest_path in Result.__repr__ (issue #34) |
-| 24 | [`toolsforexperiments/instrumentserver`](https://github.com/toolsforexperiments/instrumentserver) | [142](https://github.com/toolsforexperiments/instrumentserver/pull/142) | fix: raise descriptive error for empty/comments-only config files (#139) |
-| 25 | [`bajankristof/nedb-promises`](https://github.com/bajankristof/nedb-promises) | [81](https://github.com/bajankristof/nedb-promises/pull/81) | fix: reference correct local variable in Cursor TypeError message |
-| 26 | [`rmartin16/qbittorrent-api`](https://github.com/rmartin16/qbittorrent-api) | [628](https://github.com/rmartin16/qbittorrent-api/pull/628) | fix: correct copy-paste docstring error in rss_move_item |
-| 27 | [`blaspat/hermes-node-plugin`](https://github.com/blaspat/hermes-node-plugin) | [22](https://github.com/blaspat/hermes-node-plugin/pull/22) | fix: TokenStore.validate() leaks OSError from best-effort last_used_at write |
-| 28 | [`TheDeathDragon/LiveTranslate`](https://github.com/TheDeathDragon/LiveTranslate) | [22](https://github.com/TheDeathDragon/LiveTranslate/pull/22) | fix: validate existing venv before reusing it (issue #18) |
-| 29 | [`TobiasGlaubach/pydocmaker`](https://github.com/TobiasGlaubach/pydocmaker) | [11](https://github.com/TobiasGlaubach/pydocmaker/pull/11) | fix: pass merged template_params to backend renderers in to_html and to_tex |
-| 30 | [`rmartin16/qbittorrent-api`](https://github.com/rmartin16/qbittorrent-api) | [627](https://github.com/rmartin16/qbittorrent-api/pull/627) | fix: correct syntax errors in code examples in behavior&configuration.rst |
-| 31 | [`catull/calendariale`](https://github.com/catull/calendariale) | [672](https://github.com/catull/calendariale/pull/672) | fix: correct htts typos to https in package.json URLs |
-| 32 | [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | [85](https://github.com/openags/paper-search-mcp/pull/85) | fix: replace bare except: with except Exception: in iacr.py |
-| 33 | [`briehq/brie-extension`](https://github.com/briehq/brie-extension) | [289](https://github.com/briehq/brie-extension/pull/289) | fix: remove debug console.log from rewind-player |
-| 34 | [`aikitori/node-red-contrib-energy-charts`](https://github.com/aikitori/node-red-contrib-energy-charts) | [2](https://github.com/aikitori/node-red-contrib-energy-charts/pull/2) | fix: ReferenceError in catch block when error response is undefined |
-| 35 | [`aditiraj2006/KrishiSetu`](https://github.com/aditiraj2006/KrishiSetu) | [126](https://github.com/aditiraj2006/KrishiSetu/pull/126) | fix: add null safety checks for firebaseUser.email |
-| 36 | [`Suhani1234-5/TourEase`](https://github.com/Suhani1234-5/TourEase) | [430](https://github.com/Suhani1234-5/TourEase/pull/430) | fix: add auth middleware and ownership checks to review API routes |
-| 37 | [`zzarcon/default-passive-events`](https://github.com/zzarcon/default-passive-events) | [62](https://github.com/zzarcon/default-passive-events/pull/62) | fix: correct typo 'animationiteratio' → 'animationiteration' |
-| 38 | [`ByteJoseph/wormhole`](https://github.com/ByteJoseph/wormhole) | [2](https://github.com/ByteJoseph/wormhole/pull/2) | fix: correct typo 'recieve' to 'receive' in README |
-| 39 | [`moehrem/DiveraControl`](https://github.com/moehrem/DiveraControl) | [129](https://github.com/moehrem/DiveraControl/pull/129) | fix: handle dict sorting in _get_alarm_data to prevent KeyError |
-| 40 | [`stravo1/obsidian-gdrive-sync`](https://github.com/stravo1/obsidian-gdrive-sync) | [100](https://github.com/stravo1/obsidian-gdrive-sync/pull/100) | fix: remove debug console.log statements from main.ts |
-| 41 | [`voc0der/ytdl-material`](https://github.com/voc0der/ytdl-material) | [236](https://github.com/voc0der/ytdl-material/pull/236) | fix: correct null check logic in Telegram request handler |
-| 42 | [`wustho/epr`](https://github.com/wustho/epr) | [70](https://github.com/wustho/epr/pull/70) | fix: use raw strings for regex patterns with escaped brackets |
-| 43 | [`MakiDevelop/VirtualMe`](https://github.com/MakiDevelop/VirtualMe) | [4](https://github.com/MakiDevelop/VirtualMe/pull/4) | fix: count unique source questions for triangulation, not turns |
-| 44 | [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | [72](https://github.com/openags/paper-search-mcp/pull/72) | fix: handle None fieldsOfStudy in Semantic Scholar parser |
-| 45 | [`beeware/bugjar`](https://github.com/beeware/bugjar) | [36](https://github.com/beeware/bugjar/pull/36) | fix: respect -p/--port option in both main.py and net.py |
-| 46 | [`nautobot/nautobot-app-ssot`](https://github.com/nautobot/nautobot-app-ssot) | [1202](https://github.com/nautobot/nautobot-app-ssot/pull/1202) | fix(infoblox): pass *args **kwargs cleanly to super().run() to avoid TypeError |
-| 47 | [`projectdiscovery/utils`](https://github.com/projectdiscovery/utils) | [744](https://github.com/projectdiscovery/utils/pull/744) | fix: use correct env var names in memguardian init |
-| 48 | [`bugsink/bugsink`](https://github.com/bugsink/bugsink) | [382](https://github.com/bugsink/bugsink/pull/382) | fix: prevent module name overlap with version using break-words and flex-wrap |
-| 49 | [`Troptrap/MoneyPrinter-Enhanced`](https://github.com/Troptrap/MoneyPrinter-Enhanced) | [41](https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/41) | fix docker: use bookworm instead of deprecated buster base image |
-| 50 | [`Troptrap/MoneyPrinter-Enhanced`](https://github.com/Troptrap/MoneyPrinter-Enhanced) | [40](https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/40) | fix: convert exception to string before colored() in search.py |
-| 51 | [`vutran1710/PyrateLimiter`](https://github.com/vutran1710/PyrateLimiter) | [280](https://github.com/vutran1710/PyrateLimiter/pull/280) | fix: add close() method to avoid ResourceWarning about unclosed transports |
-| 52 | [`dscalzi/HeliosLauncher`](https://github.com/dscalzi/HeliosLauncher) | [395](https://github.com/dscalzi/HeliosLauncher/pull/395) | fix: correct operator precedence in _resolveModuleLibraries |
-| 53 | [`whiteout-project/bot`](https://github.com/whiteout-project/bot) | [88](https://github.com/whiteout-project/bot/pull/88) | fix: replace bare except clauses with except Exception |
-| 54 | [`Troptrap/MoneyPrinter-Enhanced`](https://github.com/Troptrap/MoneyPrinter-Enhanced) | [38](https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/38) | fix: remove duplicate API call in generate_metadata |
-| 55 | [`franc6/ics_calendar`](https://github.com/franc6/ics_calendar) | [272](https://github.com/franc6/ics_calendar/pull/272) | fix: replace bare except with except Exception |
-| 56 | [`azat-io/todoctor`](https://github.com/azat-io/todoctor) | [8](https://github.com/azat-io/todoctor/pull/8) | fix: replace unwrap() calls with proper error handling in collect_todo_history |
-| 57 | [`kaanozhan/Frame`](https://github.com/kaanozhan/Frame) | [58](https://github.com/kaanozhan/Frame/pull/58) | fix: XSS in markdown preview + plugin install command |
-| 58 | [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow) | [117023](https://github.com/tensorflow/tensorflow/pull/117023) | fix math_ops: use float64 for complex_abs in sign() to avoid underflow for small inputs |
-| 59 | [`Chuyu-Team/Dism-Multi-language`](https://github.com/Chuyu-Team/Dism-Multi-language) | [1185](https://github.com/Chuyu-Team/Dism-Multi-language/pull/1185) | fix: correct 4 English typos in en.xml (issue #1184) |
+| # | Stars | Upstream Repository | PR | Title |
+|:---:|:---:|:---|:---:|:---|
+| 1 | **201.4k★** | [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow) | [#117023](https://github.com/tensorflow/tensorflow/pull/117023) | fix math_ops: use float64 for complex_abs in sign() to avoid underflow for small inputs |
+| 2 | **20.9k★** | [`Chuyu-Team/Dism-Multi-language`](https://github.com/Chuyu-Team/Dism-Multi-language) | [#1185](https://github.com/Chuyu-Team/Dism-Multi-language/pull/1185) | fix: correct 4 English typos in en.xml (issue #1184) |
+| 3 | **3.9k★** | [`autokey/autokey`](https://github.com/autokey/autokey) | [#1168](https://github.com/autokey/autokey/pull/1168) | fix: remove leftover debug print() calls in UnityLauncher.rebuild_menu |
+| 4 | **3.3k★** | [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | [#72](https://github.com/openags/paper-search-mcp/pull/72) | fix: handle None fieldsOfStudy in Semantic Scholar parser |
+| 5 | **3.3k★** | [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | [#85](https://github.com/openags/paper-search-mcp/pull/85) | fix: replace bare except: with except Exception: in iacr.py |
+| 6 | **2.6k★** | [`thepowersgang/mrustc`](https://github.com/thepowersgang/mrustc) | [#413](https://github.com/thepowersgang/mrustc/pull/413) | fix(scripts): use RuntimeError instead of bare string in demangle.py |
+| 7 | **2.2k★** | [`bugsink/bugsink`](https://github.com/bugsink/bugsink) | [#382](https://github.com/bugsink/bugsink/pull/382) | fix: prevent module name overlap with version using break-words and flex-wrap |
+| 8 | **1.9k★** | [`HuangOwen/Awesome-LLM-Compression`](https://github.com/HuangOwen/Awesome-LLM-Compression) | [#196](https://github.com/HuangOwen/Awesome-LLM-Compression/pull/196) | Add MAPLE (Structural MoE Compression Framework) |
+| 9 | **1.4k★** | [`wustho/epr`](https://github.com/wustho/epr) | [#70](https://github.com/wustho/epr/pull/70) | fix: use raw strings for regex patterns with escaped brackets |
+| 10 | **1.1k★** | [`stravo1/obsidian-gdrive-sync`](https://github.com/stravo1/obsidian-gdrive-sync) | [#100](https://github.com/stravo1/obsidian-gdrive-sync/pull/100) | fix: remove debug console.log statements from main.ts |
+| 11 | **1.0k★** | [`dscalzi/HeliosLauncher`](https://github.com/dscalzi/HeliosLauncher) | [#395](https://github.com/dscalzi/HeliosLauncher/pull/395) | fix: correct operator precedence in _resolveModuleLibraries |
+| 12 | **945★** | [`TheDeathDragon/LiveTranslate`](https://github.com/TheDeathDragon/LiveTranslate) | [#22](https://github.com/TheDeathDragon/LiveTranslate/pull/22) | fix: validate existing venv before reusing it (issue #18) |
+| 13 | **724★** | [`briehq/brie-extension`](https://github.com/briehq/brie-extension) | [#289](https://github.com/briehq/brie-extension/pull/289) | fix: remove debug console.log from rewind-player |
+| 14 | **710★** | [`danielfm/pybreaker`](https://github.com/danielfm/pybreaker) | [#106](https://github.com/danielfm/pybreaker/pull/106) | fix: replace Python 2 print statement with print() in README |
+| 15 | **532★** | [`vutran1710/PyrateLimiter`](https://github.com/vutran1710/PyrateLimiter) | [#280](https://github.com/vutran1710/PyrateLimiter/pull/280) | fix: add close() method to avoid ResourceWarning about unclosed transports |
+| 16 | **525★** | [`azat-io/todoctor`](https://github.com/azat-io/todoctor) | [#8](https://github.com/azat-io/todoctor/pull/8) | fix: replace unwrap() calls with proper error handling in collect_todo_history |
+| 17 | **518★** | [`rmartin16/qbittorrent-api`](https://github.com/rmartin16/qbittorrent-api) | [#627](https://github.com/rmartin16/qbittorrent-api/pull/627) | fix: correct syntax errors in code examples in behavior&configuration.rst |
+| 18 | **518★** | [`rmartin16/qbittorrent-api`](https://github.com/rmartin16/qbittorrent-api) | [#628](https://github.com/rmartin16/qbittorrent-api/pull/628) | fix: correct copy-paste docstring error in rss_move_item |
+| 19 | **462★** | [`kaanozhan/Frame`](https://github.com/kaanozhan/Frame) | [#58](https://github.com/kaanozhan/Frame/pull/58) | fix: XSS in markdown preview + plugin install command |
+| 20 | **364★** | [`zzarcon/default-passive-events`](https://github.com/zzarcon/default-passive-events) | [#62](https://github.com/zzarcon/default-passive-events/pull/62) | fix: correct typo 'animationiteratio' → 'animationiteration' |
+| 21 | **299★** | [`bajankristof/nedb-promises`](https://github.com/bajankristof/nedb-promises) | [#81](https://github.com/bajankristof/nedb-promises/pull/81) | fix: reference correct local variable in Cursor TypeError message |
+| 22 | **256★** | [`beeware/bugjar`](https://github.com/beeware/bugjar) | [#36](https://github.com/beeware/bugjar/pull/36) | fix: respect -p/--port option in both main.py and net.py |
+| 23 | **250★** | [`xcc-zach/xtalk`](https://github.com/xcc-zach/xtalk) | [#67](https://github.com/xcc-zach/xtalk/pull/67) | fix: use modern Starlette TemplateResponse signature in sample app |
+| 24 | **202★** | [`franc6/ics_calendar`](https://github.com/franc6/ics_calendar) | [#272](https://github.com/franc6/ics_calendar/pull/272) | fix: replace bare except with except Exception |
+| 25 | **142★** | [`projectdiscovery/utils`](https://github.com/projectdiscovery/utils) | [#744](https://github.com/projectdiscovery/utils/pull/744) | fix: use correct env var names in memguardian init |
+| 26 | **101★** | [`github/annotated-logger`](https://github.com/github/annotated-logger) | [#141](https://github.com/github/annotated-logger/pull/141) | fix: correct post_call TypeVar in annotate_logs overload + docstring typos |
+| 27 | **96★** | [`whiteout-project/bot`](https://github.com/whiteout-project/bot) | [#88](https://github.com/whiteout-project/bot/pull/88) | fix: replace bare except clauses with except Exception |
+| 28 | **93★** | [`Adya84/ha-world-cup-2026`](https://github.com/Adya84/ha-world-cup-2026) | [#78](https://github.com/Adya84/ha-world-cup-2026/pull/78) | fix(sensor): handle missing/None score dict in full_time_score |
+| 29 | **93★** | [`Adya84/ha-world-cup-2026`](https://github.com/Adya84/ha-world-cup-2026) | [#81](https://github.com/Adya84/ha-world-cup-2026/pull/81) | fix(coordinator): update met.no User-Agent to current manifest version |
+| 30 | **63★** | [`nautobot/nautobot-app-ssot`](https://github.com/nautobot/nautobot-app-ssot) | [#1202](https://github.com/nautobot/nautobot-app-ssot/pull/1202) | fix(infoblox): pass *args **kwargs cleanly to super().run() to avoid TypeError |
+| 31 | **58★** | [`voc0der/ytdl-material`](https://github.com/voc0der/ytdl-material) | [#236](https://github.com/voc0der/ytdl-material/pull/236) | fix: correct null check logic in Telegram request handler |
+| 32 | **52★** | [`dwdyer/familytree`](https://github.com/dwdyer/familytree) | [#72](https://github.com/dwdyer/familytree/pull/72) | fix: replace print(e) with logger.exception in Location.save |
+| 33 | **51★** | [`KTS-o7/better_bing_image_downloader`](https://github.com/KTS-o7/better_bing_image_downloader) | [#35](https://github.com/KTS-o7/better_bing_image_downloader/pull/35) | fix: include manifest_path in Result.__repr__ (issue #34) |
+| 34 | **51★** | [`juanmanueldaza/linkedin2md`](https://github.com/juanmanueldaza/linkedin2md) | [#44](https://github.com/juanmanueldaza/linkedin2md/pull/44) | fix: escape pipe and newline in markdown table cells (#40) |
+| 35 | **50★** | [`cneud/alto-tools`](https://github.com/cneud/alto-tools) | [#31](https://github.com/cneud/alto-tools/pull/31) | fix: handle ET.ParseError and unknown namespace in alto_parse |
+| 36 | **49★** | [`Saigesp/json-translate`](https://github.com/Saigesp/json-translate) | [#41](https://github.com/Saigesp/json-translate/pull/41) | fix: rename DEELP_SUPPORTED_LANGS typo to DEEPL_SUPPORTED_LANGS |
+| 37 | **49★** | [`Saigesp/json-translate`](https://github.com/Saigesp/json-translate) | [#42](https://github.com/Saigesp/json-translate/pull/42) | fix: correct specifig typo to specific in docstrings |
+| 38 | **45★** | [`Suhani1234-5/TourEase`](https://github.com/Suhani1234-5/TourEase) | [#430](https://github.com/Suhani1234-5/TourEase/pull/430) | fix: add auth middleware and ownership checks to review API routes |
+| 39 | **28★** | [`MakiDevelop/VirtualMe`](https://github.com/MakiDevelop/VirtualMe) | [#4](https://github.com/MakiDevelop/VirtualMe/pull/4) | fix: count unique source questions for triangulation, not turns |
+| 40 | **20★** | [`Troptrap/MoneyPrinter-Enhanced`](https://github.com/Troptrap/MoneyPrinter-Enhanced) | [#38](https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/38) | fix: remove duplicate API call in generate_metadata |
+| 41 | **20★** | [`Troptrap/MoneyPrinter-Enhanced`](https://github.com/Troptrap/MoneyPrinter-Enhanced) | [#40](https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/40) | fix: convert exception to string before colored() in search.py |
+| 42 | **20★** | [`Troptrap/MoneyPrinter-Enhanced`](https://github.com/Troptrap/MoneyPrinter-Enhanced) | [#41](https://github.com/Troptrap/MoneyPrinter-Enhanced/pull/41) | fix docker: use bookworm instead of deprecated buster base image |
+| 43 | **17★** | [`multiformats/py-multihash`](https://github.com/multiformats/py-multihash) | [#59](https://github.com/multiformats/py-multihash/pull/59) | fix: correct broken format string in decode() TypeError message |
+| 44 | **17★** | [`catull/calendariale`](https://github.com/catull/calendariale) | [#672](https://github.com/catull/calendariale/pull/672) | fix: correct htts typos to https in package.json URLs |
+| 45 | **15★** | [`Young-TW/yush`](https://github.com/Young-TW/yush) | [#48](https://github.com/Young-TW/yush/pull/48) | fix(shell): decode waitpid() status in exec_file (issue #40) |
+| 46 | **14★** | [`moehrem/DiveraControl`](https://github.com/moehrem/DiveraControl) | [#129](https://github.com/moehrem/DiveraControl/pull/129) | fix: handle dict sorting in _get_alarm_data to prevent KeyError |
+| 47 | **13★** | [`aditiraj2006/KrishiSetu`](https://github.com/aditiraj2006/KrishiSetu) | [#126](https://github.com/aditiraj2006/KrishiSetu/pull/126) | fix: add null safety checks for firebaseUser.email |
+| 48 | **13★** | [`toolsforexperiments/instrumentserver`](https://github.com/toolsforexperiments/instrumentserver) | [#142](https://github.com/toolsforexperiments/instrumentserver/pull/142) | fix: raise descriptive error for empty/comments-only config files (#139) |
+| 49 | **9★** | [`brufino/paint_by_numbers`](https://github.com/brufino/paint_by_numbers) | [#2](https://github.com/brufino/paint_by_numbers/pull/2) | fix: convert set to list before random.sample in segmentation loop |
+| 50 | **7★** | [`ryanfroese/homebridge-smartcielo`](https://github.com/ryanfroese/homebridge-smartcielo) | [#11](https://github.com/ryanfroese/homebridge-smartcielo/pull/11) | fix: prevent UnhandledPromiseRejection from crashing the child bridge (#10) |
+| 51 | **5★** | [`blaspat/hermes-node-plugin`](https://github.com/blaspat/hermes-node-plugin) | [#22](https://github.com/blaspat/hermes-node-plugin/pull/22) | fix: TokenStore.validate() leaks OSError from best-effort last_used_at write |
+| 52 | **5★** | [`jweber93/tv-calibration`](https://github.com/jweber93/tv-calibration) | [#356](https://github.com/jweber93/tv-calibration/pull/356) | fix: show every predicted setting's reason and collapse AI Assistant by default |
+| 53 | **2★** | [`ByteJoseph/wormhole`](https://github.com/ByteJoseph/wormhole) | [#2](https://github.com/ByteJoseph/wormhole/pull/2) | fix: correct typo 'recieve' to 'receive' in README |
+| 54 | **2★** | [`inference-gateway/infer-action`](https://github.com/inference-gateway/infer-action) | [#100](https://github.com/inference-gateway/infer-action/pull/100) | fix(recover): retry push after pull --rebase on non-fast-forward rejection |
+| 55 | **1★** | [`TobiasGlaubach/pydocmaker`](https://github.com/TobiasGlaubach/pydocmaker) | [#11](https://github.com/TobiasGlaubach/pydocmaker/pull/11) | fix: pass merged template_params to backend renderers in to_html and to_tex |
+| 56 | **-** | [`aikitori/node-red-contrib-energy-charts`](https://github.com/aikitori/node-red-contrib-energy-charts) | [#2](https://github.com/aikitori/node-red-contrib-energy-charts/pull/2) | fix: ReferenceError in catch block when error response is undefined |
+| 57 | **-** | [`AkashNegi1/CreatorLensAI`](https://github.com/AkashNegi1/CreatorLensAI) | [#5](https://github.com/AkashNegi1/CreatorLensAI/pull/5) | fix(rag): tolerate LLM citation drift in parseChunkCitations |
+| 58 | **-** | [`sulthonzh/git-bulk`](https://github.com/sulthonzh/git-bulk) | [#8](https://github.com/sulthonzh/git-bulk/pull/8) | fix: include root directory itself in repo discovery |
+| 59 | **-** | [`LunchBox951/Plex-Management`](https://github.com/LunchBox951/Plex-Management) | [#20](https://github.com/LunchBox951/Plex-Management/pull/20) | fix(grab): reset stale progress and seed_ratio when reusing a terminal row (closes #16) |
 
 </details>
 
 ---
 
-## Tier A: Deep Engineering Cores, Protocols & Products (`#18 - #50`, 33 Repositories, Score 75-84)
+## Tier S: Flagship Systems & Deep Research (`#1 - #16`)
 
-| Rank | Score | Repository | Domain | Stack | Architectural Summary |
-|:---:|:---:|:---|:---|:---:|:---|
-| **#18** | `83` | [**SignalHop**](https://github.com/AmSach/SignalHop) | Autonomous Robotics, Embedded & DSP | `Python` | 37 Commits | Arduino C++ + 20 Physics/TDMA/FEC Acoustic Simulators - Full-stack physical-layer communication simulator and embedded C++ pipeline modeling real acoustic channel impairments. |
-| **#19** | `83` | [**munchkin-ai**](https://github.com/AmSach/munchkin-ai) | Full-Stack Products, Agents & Infra | `Python` | 1.22MB Python | Windows COM UI Automation + Differential Psyche + AdamW - Deep OS-level desktop automation combined with dynamical-system state modeling and asynchronous local self-training. |
-| **#20** | `82` | [**bitforge**](https://github.com/AmSach/bitforge) ([Live](https://github.com/AmSach/bitforge)) | AI & Model Compression | `Python` | 2 stars | Low-Bit Packing + Context Trimming + Block Pruning for MCUs - Clean pyproject package combining three orthogonal model-shrinking passes with unit test verification. |
-| **#21** | `82` | [**neuro-discovery**](https://github.com/AmSach/neuro-discovery) | Full-Stack Products, Agents & Infra | `Python` | OpenAlex + arXiv Ingestion | NetworkX SRO Knowledge Graph | Contradiction Engine - Implements structured graph topology mining, multi-role adversarial falsification checks, and containerized reproducibility. |
-| **#22** | `81` | [**Lingua**](https://github.com/AmSach/Lingua) ([Live](https://linguanow.vercel.app)) | Full-Stack Products, Agents & Infra | `HTML` | Live Vercel App | Single-File 218KB HTML | WASM OCR Pool + 10-Provider Cascade - Solves multi-column document reconstruction and complex-script shaping entirely client-side inside a single zero-server artifact. |
-| **#23** | `81` | [**neumann**](https://github.com/AmSach/neumann) | AI & Model Compression | `HTML` | 48 Commits | Deterministic Symbolic Control Kernel | SPEC + Graphify - 48-commit codebase backed by formal specification, Graphify structural graphs, and Python test harness. |
-| **#24** | `80` | [**nexus**](https://github.com/AmSach/nexus) ([Live](https://osnexus.vercel.app)) | Security, Sandboxing & OSINT | `JavaScript` | 91 Commits | 2.85MB JS/TS | Live at osnexus.vercel.app - 91-commit architecture handling multi-source signal ingestion, entity correlation, and dense interactive visualization. |
-| **#25** | `80` | [**pr-pilot**](https://github.com/AmSach/pr-pilot) ([Live](https://tcconnally.github.io/pr-pilot)) | Full-Stack Products, Agents & Infra | `Python` | 38 Commits | 5-Agent Review Chain | CI + Claims Audit + Docker - Separates patch synthesis from adversarial verification and deterministic test gating inside a 38-commit production pipeline. |
-| **#26** | `80` | [**hyperscale-ai**](https://github.com/AmSach/hyperscale-ai) | AI & Model Compression | `Python` | HAT-GAN + SD ControlNet Frequency Separation + GFPGAN | Dynamic 6GB Tiling - Original pipeline reordering and low/high-frequency separation prevents generative color drift while cutting 4x-8x upscale runtime 10x. |
-| **#27** | `79` | [**agadahealth**](https://github.com/AmSach/agadahealth) ([Live](https://agadahealth.vercel.app)) | Full-Stack Products, Agents & Infra | `JavaScript` | 113 Commits | Live at agadahealth.vercel.app | Medicine OCR + Bioequivalence - 113 commits delivering production client/API verification, drug salt normalization, and real-world price-transparency lookups. |
-| **#28** | `79` | [**diplomatic-embeddings**](https://github.com/AmSach/diplomatic-embeddings) | Full-Stack Products, Agents & Infra | `Python` | Python + Electron + SQLite (10k+ Nodes) + Cytoscape Network Graph - Combines multi-threaded treaty ingestion, stance extraction, vector indexing, and cross-platform Electron/Cytoscape rendering. |
-| **#29** | `78` | [**stegachirp**](https://github.com/AmSach/stegachirp) | Autonomous Robotics, Embedded & DSP | `Python` | 3 stars | Pure Stdlib Python | >19.5 kHz Ultrasonic FSK Audio Modem - Pure-stdlib signal synthesis, matched filtering, and framing modulation verified by automated round-trip tests. |
-| **#30** | `78` | [**party-sync**](https://github.com/AmSach/party-sync) ([Live](https://party-sync-kappa.vercel.app)) | Full-Stack Products, Agents & Infra | `JavaScript` | 40 Commits | Live at party-sync-kappa.vercel.app | Multi-Device Audio Mesh - 40-commit real-time clock-sync and Web Audio buffering implementation deployed live on Vercel. |
-| **#31** | `78` | [**festos**](https://github.com/AmSach/festos) ([Live](https://festos-wheat.vercel.app)) | Full-Stack Products, Agents & Infra | `Python` | 17 Commits | Live at festos-wheat.vercel.app | 2,800-Person Logistics OS - Real constraint-driven operations engine with SQLite persistence, audit exports, and live Vercel deployment. |
-| **#32** | `78` | [**crayondrift**](https://github.com/AmSach/crayondrift) | Distributed Systems & Protocols | `HTML` | Single HTML File | Yjs CRDT + WebRTC Mesh | Zero Build Step - Zero-infrastructure CRDT synchronization and P2P mesh signaling verified with test suite. |
-| **#33** | `78` | [**FlashGrid**](https://github.com/AmSach/FlashGrid) | Security, Sandboxing & OSINT | `Python` | Serverless LAN Mesh | UDP Discovery + ECDH + AES-256-GCM - Implements full cryptographic handshake and chunked authenticated LAN transport without central servers or cloud relays. |
-| **#34** | `78` | [**nexus-intel**](https://github.com/AmSach/nexus-intel) | Security, Sandboxing & OSINT | `JavaScript` | 2.15MB JS + FastAPI + ACPL/VOX Forecasting + SQLite - Multi-engine geopolitical telemetry and quantitative probability forecasting backed by persistent SQLite/WAL storage. |
-| **#35** | `78` | [**pybox**](https://github.com/AmSach/pybox) | Security, Sandboxing & OSINT | `Python` | 200 Lines | Linux rlimits + seccomp Syscall Sandbox | Zero Docker - Direct kernel-level isolation primitives in ~200 lines of Python backed by unit tests and strict boundary validation. |
-| **#36** | `78` | [**whispervault**](https://github.com/AmSach/whispervault) | AI & Model Compression | `TypeScript` | TypeScript + WebGPU LLM + Local RAG + Vitest | Zero Servers - Combines client-side WebGPU inference, local RAG indexing, Tailwind UI, and Vitest verification. |
-| **#37** | `77` | [**chronoseries**](https://github.com/AmSach/chronoseries) | Distributed Systems & Protocols | `Python` | Pure Stdlib Python | Custom Columnar .cs Format | Delta + RLE Codecs - Custom binary columnar format and adaptive compression codecs implemented in pure standard-library Python with full test suite. |
-| **#38** | `77` | [**echoprint**](https://github.com/AmSach/echoprint) | Security, Sandboxing & OSINT | `Python` | Zero-Dep Python | 500-Line TCP/IP OS Stack Fingerprinter | No nmap - Raw packet header analysis and deterministic OS signature matching without external scanning binaries. |
-| **#39** | `77` | [**meshfwd**](https://github.com/AmSach/meshfwd) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | PRoPHET DTN Routing | 30 Unit Tests - Mathematically grounded epidemic/probabilistic routing validated across 30 deterministic unit tests. |
-| **#40** | `76` | [**causal-clock**](https://github.com/AmSach/causal-clock) | Distributed Systems & Protocols | `Python` | 1 star | Zero-Dep Python | Producer-Local Sequence Causal Ordering - Clean total-order causal invariance under arbitrary batch reordering and clock skew, backed by pyproject + tests. |
-| **#41** | `76` | [**blinkspan**](https://github.com/AmSach/blinkspan) | Distributed Systems & Protocols | `Python` | Zero-Dep Single-File Python | Deterministic Packet Link Simulator - Seeded deterministic queue/jitter model eliminating flaky timing in protocol test suites. |
-| **#42** | `76` | [**loramesh**](https://github.com/AmSach/loramesh) | Autonomous Robotics, Embedded & DSP | `Python` | Zero-Dep Python | Link Budget + Chirp Airtime + Duty-Cycle + Flood Routing - Accurate Semtech airtime equations and MAC-layer duty-cycle enforcement verified via unit tests. |
-| **#43** | `75` | [**llm-foundry**](https://github.com/AmSach/llm-foundry) | AI & Model Compression | `Python` | 1 star | 19 Commits | Modular Memory, Tokenizer, Compression & Eval Workshop - 19-commit systems scaffold integrating multi-provider orchestration with structured benchmark JSON/Markdown reports. |
-| **#44** | `75` | [**entropic-pegasus**](https://github.com/AmSach/entropic-pegasus) | AI & Model Compression | `Python` | 1 star | 13 Commits | Model-Agnostic Lossless Tensor Archive + LaTeX Paper - Early architectural foundation for Middleout-Lattice with LaTeX paper artifacts and byte-exact round-trip tests. |
-| **#45** | `75` | [**mosaic-compress**](https://github.com/AmSach/mosaic-compress) | Low-Level C++, Graphics & Engines | `Python` | 1 star | Byte-Plane Entropy Transform + Zstd/LZMA | Beats bz2 Speed & Ratio - Simple, high-leverage domain transform validated with reproducible comparative benchmark harnesses. |
-| **#46** | `75` | [**unlimited-ocr**](https://github.com/AmSach/unlimited-ocr) | Full-Stack Products, Agents & Infra | `Python` | Electron Desktop GUI + Python OCR IPC Pipeline | 100% Air-Gapped - Clean IPC bridge between Electron UI and offline Python document extraction with zero cloud uploads. |
-| **#47** | `75` | [**MicroPyFW**](https://github.com/AmSach/MicroPyFW) | Autonomous Robotics, Embedded & DSP | `Python` | Asyncio-First MicroPython Firmware | ESP32/STM32 Drivers + OTA + State - Brings structured cooperative multitasking and modular driver/OTA lifecycle to bare-metal microcontrollers. |
-| **#48** | `75` | [**swarmdraft**](https://github.com/AmSach/swarmdraft) | Autonomous Robotics, Embedded & DSP | `Python` | Zero-Dep Python | Deterministic Battery-Aware Sealed-Bid Swarm Auctions - Game-theoretic decentralized dispatch preventing single-robot depletion under intermittent connectivity. |
-| **#49** | `75` | [**capseal**](https://github.com/AmSach/capseal) | Security, Sandboxing & OSINT | `Python` | Zero-Dep Python | Offline HMAC-SHA256 Capability Tokens - Self-contained cryptographic delegation primitives with unit-tested attenuation, expiry, and tamper verification. |
-| **#50** | `75` | [**shardcast**](https://github.com/AmSach/shardcast) | Distributed Systems & Protocols | `Python` | Zero-Dep ~370-Line Python | UDP Multicast Discovery + 6-Char Code TCP - Complete peer discovery and streamed framing protocol in ~370 lines of pure stdlib Python with automated tests. |
+| Rank | Score | Project | Stack | What It Does |
+|:---:|:---:|:---|:---:|:---|
+| **#1** | `99` | [**maple**](https://github.com/AmSach/maple) (65★) | `Python` | Manifold-Activated Pruning of Latent Experts: structural MoE compression shrinking Gemma 4 26B (4.75 GB), DeepSeek-Coder-V2-Lite (4.50 GB), Inkling 2 Mini, and Qwen4-3... |
+| **#2** | `91` | [**voxelnav**](https://github.com/AmSach/voxelnav) (26★) | `C++` | Real-time semantic 3D voxel occupancy mapping and costmap plugin for ROS2 autonomous navigation hitting sub-100ms frame latency on embedded Jetson Nano hardware. |
+| **#3** | `87` | [**middleout-lattice**](https://github.com/AmSach/middleout-lattice) (1★) | `C++` | Multi-Scale Context-Predictive Range Coder (MS-CPRC) engineered in C++ with AVX2/SIMD primitives and static dictionary modeling, beating Zstd L22 and Brotli on standar... |
+| **#4** | `84` | [**GhostPilot**](https://github.com/AmSach/GhostPilot) (6★) | `Python` | GPS-denied autonomous drone navigation stack pairing VINS-Mono visual-inertial odometry, Nav2 path planning, mock ROS2 simulation, and natural-language LLM mission par... |
+| **#5** | `84` | [**CMF-Infinity**](https://github.com/AmSach/CMF-Infinity) (1★) | `Python` | Continuous Meaning Field (CMF) language modeling architecture beyond discrete next-token prediction, complete with custom C++ ops, distributed PyTorch trainers, and Co... |
+| **#6** | `84` | [**DefSpace**](https://github.com/AmSach/DefSpace) | `HTML` | Defence Space Agency (DSA) Space Contingency Training Simulator built for the iDEX PRIME X #9 initiative (Rs 10 Crore grant build) with live TLE satellite orbital trac... |
+| **#7** | `82` | [**kvquant**](https://github.com/AmSach/kvquant) (7★) | `Python` | Drop-in asymmetric INT2/INT4 Key-Value cache compressor shrinking Transformer context memory footprints to enable long-context 70B-class inference within 8 GB RAM budg... |
+| **#8** | `82` | [**kernelweave**](https://github.com/AmSach/kernelweave) (1★) | `Python` | Neuro-symbolic operating layer for LLMs that compiles repeated reasoning traces into deterministic verified skill kernels with Ollama/local execution and benchmark sui... |
+| **#9** | `82` | [**sos**](https://github.com/AmSach/sos) | `Python` | MCP-native AI Agent Operating System spanning 860+ source files: Redis pub/sub bus, SSE MCP gateway, multi-agent squad service, typed SSO contracts, and multi-model or... |
+| **#10** | `81` | [**latency-engine**](https://github.com/AmSach/latency-engine) | `Python` | Sub-millisecond C++20 and async Python high-frequency statistical arbitrage and perpetual futures funding-rate engine with lock-free thread-safe queues and live venue... |
+| **#11** | `80` | [**alphadesk-quant**](https://github.com/AmSach/alphadesk-quant) | `Python` | Institutional-grade AI Quant Workstation combining SEC filing bull-vs-bear LLM debates, insider cluster-buy radar, earnings-call alpha extraction, Bloomberg-style term... |
+| **#12** | `79` | [**attempt-3d-engine**](https://github.com/AmSach/attempt-3d-engine) | `C++` | Complete 3D game engine and Zombie Survival FPS written from scratch in pure C++ with Win32/GDI rasterizer, skeletal zombie AI, vehicle physics, audio mixer, and font... |
+| **#13** | `78` | [**nexus**](https://github.com/AmSach/nexus) (1★) | `JavaScript` | Real-time Global OSINT platform across 103 source files fusing GDELT geopolitical streams, satellite API feeds, interactive conflict maps, and finance game-theory anal... |
+| **#14** | `78` | [**agadahealth**](https://github.com/AmSach/agadahealth) | `JavaScript` | AI-powered medicine strip optical scanner and generic alternative finder across 42 source files with multilingual translations, health reports, and composition matching. |
+| **#15** | `78` | [**decision-analytics-engine**](https://github.com/AmSach/decision-analytics-engine) | `Python` | Econometric causal inference (DiD, 2SLS, PSM), survival/cohort LTV modeling, adversarial game theory solver, and native desktop node-spreadsheet engine for B-school ca... |
+| **#16** | `74` | [**neuro-discovery**](https://github.com/AmSach/neuro-discovery) | `Python` | Autonomous Scientific Discovery Engine spanning 60 source files: academic citation knowledge graphs, statistical contradiction detection, and multi-agent hypothesis sy... |
 
 ---
 
-## Complete Ranked Archive (`#51 - #123`: Tiers B, C & D)
+## Tier A: Core AI, Kernels, Quant & Applied Products (`#17 - #42`, 26 Repos)
+
+| Rank | Score | Project | Stack | What It Does |
+|:---:|:---:|:---|:---:|:---|
+| **#17** | `73` | [**neumann**](https://github.com/AmSach/neumann) | `HTML` | Deterministic symbolic routing kernel for multi-agent LLM systems enforcing formal transition rules, fusion watchers, interviewer verification, and graph topology insp... |
+| **#18** | `72` | [**SignalHop**](https://github.com/AmSach/SignalHop) (1★) | `Python` | Off-grid ultrasonic/acoustic mesh networking stack combining ESP32 C++ acoustic modem firmware with channel absorption, multipath ranging error, and battery physics si... |
+| **#19** | `71` | [**hyperscale-ai**](https://github.com/AmSach/hyperscale-ai) | `Python` | Local GPU super-resolution image upscaler engineered as a free offline alternative to Topaz Photo AI with zero cloud uploads or subscriptions. |
+| **#20** | `70` | [**diplomatic-embeddings**](https://github.com/AmSach/diplomatic-embeddings) | `Python` | Geopolitical knowledge graph and UN treaty resolution engine mining diplomatic voting blocs, stance embeddings, and bilateral policy trajectories across Electron and P... |
+| **#21** | `70` | [**munchkin-ai**](https://github.com/AmSach/munchkin-ai) | `Python` | Autonomous desktop AI companion architecture (1.25 MB core Python) featuring continuous life loop, psyche state machine, and long-term episodic memory. |
+| **#22** | `68` | [**bitforge**](https://github.com/AmSach/bitforge) (2★) | `Python` | Auto-compresses language models for constrained microcontrollers with bare-metal C code generation (c_codegen.py) and hardware cycle simulator. |
+| **#23** | `66` | [**entropic-pegasus**](https://github.com/AmSach/entropic-pegasus) (1★) | `Python` | Lossless tensor shard compression research package (middleout_lattice) applying byte-plane transforms and entropy modeling to deep learning checkpoints. |
+| **#24** | `66` | [**pr-pilot**](https://github.com/AmSach/pr-pilot) | `Python` | 5-agent autonomous pull-request review pipeline built for Gemini XPRIZE with claims auditing, Dockerized workers, and architecture synthesis. |
+| **#25** | `64` | [**Eoove**](https://github.com/AmSach/Eoove) | `Python` | PersonVec cross-time narrative continuity engine and multimodal hardware connector ecosystem (174 source files) with extensive automated connector test suites. |
+| **#26** | `59` | [**festos**](https://github.com/AmSach/festos) | `Python` | Full operational control room built to run the 3-day, 2,800-person Aarohan inter-college fest covering scheduling, accommodation logistics, and live APIs. |
+| **#27** | `56` | [**sentience**](https://github.com/AmSach/sentience) (1★) | `Python` | Local-first AI computer runtime orchestrating multi-agent tool execution, persistent memory, and shell control 100% on user hardware. |
+| **#28** | `56` | [**llm-foundry**](https://github.com/AmSach/llm-foundry) (1★) | `Python` | Modular workshop and benchmarking harness around local LLMs with agent runners, paper notes, and automated JSON evaluation reports. |
+| **#29** | `55` | [**nexus-intel**](https://github.com/AmSach/nexus-intel) | `JavaScript` | v4 Real-time global OSINT platform integrating live news, conflict zone heatmaps, geopolitical prediction markets, and satellite imagery tracks across 96 source files. |
+| **#30** | `53` | [**party-sync**](https://github.com/AmSach/party-sync) | `JavaScript` | Precision multi-device Web Audio and movie synchronization mesh aligning smartphone speakers and laptop screens with real-time drift correction. |
+| **#31** | `48` | [**Lingua**](https://github.com/AmSach/Lingua) (1★) | `HTML` | High-speed document translation pipeline translating 600-page PDFs in seconds while reconstructing original layout geometry identically. |
+| **#32** | `48` | [**tomcat**](https://github.com/AmSach/tomcat) | `JavaScript` | Custom browser 3D simulation scene with integrated Three.js module runtime, lighting controls, debug inspector, and SPEC architecture. |
+| **#33** | `46` | [**stegachirp**](https://github.com/AmSach/stegachirp) (3★) | `Python` | Zero-dependency pure-Python ultrasonic FSK acoustic steganography encoder/decoder operating directly on raw WAV PCM frames without numpy or scipy. |
+| **#34** | `46` | [**excel-node-engine**](https://github.com/AmSach/excel-node-engine) | `Python` | Native desktop node-graph spreadsheet and DAG execution workspace linking tabular formulas cleanly to Python transformation nodes. |
+| **#35** | `45` | [**nfs-web-racer**](https://github.com/AmSach/nfs-web-racer) | `TypeScript` | Interactive 3D browser arcade racer built with React Three Fiber, Vite, custom car dynamics, and an accompanying Game Design Document. |
+| **#36** | `44` | [**sarva**](https://github.com/AmSach/sarva) | `HTML` | Decentralized heterogeneous compute grid pooling idle nodes across LAN/WAN with worker node agents, job scheduling, and companion dashboard. |
+| **#37** | `42` | [**whispervault**](https://github.com/AmSach/whispervault) | `TypeScript` | 100% local in-browser second brain powered by WebGPU LLM inference and client-side IndexedDB vector RAG with zero server round-trips. |
+| **#38** | `42` | [**cosmicpulse**](https://github.com/AmSach/cosmicpulse) | `JavaScript` | Interactive 3D Solar System explorer with live Keplerian orbital mechanics and Hohmann transfer trajectory delta-V planner. |
+| **#39** | `41` | [**mosaic-compress**](https://github.com/AmSach/mosaic-compress) (1★) | `Python` | Fast lossless compressor applying structured byte-plane transpositions before Zstd entropy coding to beat bzip2 on both ratio and speed. |
+| **#40** | `41` | [**mcp-inspector**](https://github.com/AmSach/mcp-inspector) | `TypeScript` | Browser-based security fuzzer and protocol inspector for Model Context Protocol (MCP) servers and WebMCP pages featuring an attack payload corpus and threat cards. |
+| **#41** | `40` | [**claw**](https://github.com/AmSach/claw) | `Python` | Local AI workspace combining headless browser control, TypeScript SQLite persistence, and Python agent execution completely on local hardware. |
+| **#42** | `40` | [**pybox**](https://github.com/AmSach/pybox) | `Python` | Lightweight Python execution sandbox enforcing POSIX resource limits and seccomp syscall filtering to isolate untrusted code safely. |
+
+---
+
+## All Remaining Public Work (`#43 - #117`)
 
 <details>
-<summary><strong>Tier B: Focused Utilities, Simulators & Domain Tools (#51 - #100, 50 Repositories, Score 60-74)</strong></summary>
+<summary><strong>Tier B: Protocols, Networking, Security & Compilers (#43 - #82, 40 Repos)</strong></summary>
 
-| Rank | Score | Repository | Domain | Stack | Architectural Summary |
-|:---:|:---:|:---|:---|:---:|:---|
-| **#51** | `74` | [**Eoove**](https://github.com/AmSach/Eoove) | Full-Stack Products, Agents & Infra | `Python` | 211 Commits | Python + Vue 3 | Marr Computational-Level PersonVec Modeling - Highest commit count among web/AI prototypes with explicit architectural boundaries and QA verification suites. |
-| **#52** | `74` | [**sarva**](https://github.com/AmSach/sarva) | Distributed Systems & Protocols | `HTML` | FastAPI + PostgreSQL + Next.js + Docker Worker Agent + LaTeX Docs - End-to-end distributed compute marketplace integrating node heartbeats, scheduling APIs, and cross-platform packaging. |
-| **#53** | `73` | [**tailweave**](https://github.com/AmSach/tailweave) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | Fan-Out Retry Tail-Latency & Metastable Collapse Simulator - Reproduces subtle metastable retry amplification cleanly in zero-dep Python with automated tests. |
-| **#54** | `73` | [**beaconweave**](https://github.com/AmSach/beaconweave) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | HMAC-SHA256 Replay-Safe Device Beacons - Strict replay-window state invariants and HMAC verification backed by deterministic unit tests. |
-| **#55** | `73` | [**BinScope**](https://github.com/AmSach/BinScope) | Security, Sandboxing & OSINT | `Python` | Cryptographic Binary Provenance + Entropy Profiling for LLM Code - Addresses supply-chain verification of AI-authored binaries through reproducible entropy and structural signatures. |
-| **#56** | `73` | [**edgeweave**](https://github.com/AmSach/edgeweave) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | Time-Expanded Earliest-Arrival Contact Graph Routing - Time-dependent Dijkstra contact-graph routing in pure Python stdlib with unit-tested schedule edge cases. |
-| **#57** | `73` | [**ghostmeet**](https://github.com/AmSach/ghostmeet) | Security, Sandboxing & OSINT | `TypeScript` | TypeScript + Cloudflare Durable Objects | Ephemeral Self-Destructing Chat - Edge-stateful serverless concurrency on Durable Objects with Wrangler deployment config and tests. |
-| **#58** | `73` | [**quorumlight**](https://github.com/AmSach/quorumlight) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | Battery-Weighted Median Consensus & Outlier Rejection - Fault-tolerant bounded aggregation tailored for power-constrained field networks. |
-| **#59** | `73` | [**relayproof**](https://github.com/AmSach/relayproof) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | Replay-Aware Cryptographic Delivery Receipts - Minimalist zero-dependency verification semantics with complete unit test suite. |
-| **#60** | `72` | [**faultloom**](https://github.com/AmSach/faultloom) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | Deterministic NDJSON Stream Fault Injector - Seed-reproducible stream corruption primitive validating idempotency and consumer ordering logic. |
-| **#61** | `72` | [**SurfaceLedger**](https://github.com/AmSach/SurfaceLedger) | Full-Stack Products, Agents & Infra | `Python` | Zero-Dep Python AST | Public API Snapshotter & Breaking-Change Diff - Zero-execution AST surface extraction avoiding side effects during CI semver/API compatibility checks. |
-| **#62** | `72` | [**tracelet**](https://github.com/AmSach/tracelet) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | NDJSON Span Critical-Path Summarizer - Exact DAG critical-path computation over span trees in pure stdlib Python. |
-| **#63** | `72` | [**driftlock**](https://github.com/AmSach/driftlock) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | Authenticated Framing + Persistent Replay Guard - Persists nonce/sequence high-water marks across restarts to prevent replay attacks on intermittent links. |
-| **#64** | `72` | [**ember-sense**](https://github.com/AmSach/ember-sense) | Autonomous Robotics, Embedded & DSP | `Python` | Bounded UDP Embedded Telemetry + Online Statistical Anomaly Collector - Self-contained edge telemetry loop running without cloud brokers or external ML runtimes. |
-| **#65** | `72` | [**packetloom**](https://github.com/AmSach/packetloom) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | Contact-Window Bundle Forwarding Planner - Clean deterministic contact scheduling algorithm verified by test suite. |
-| **#66** | `71` | [**Omega-System**](https://github.com/AmSach/Omega-System) | Full-Stack Products, Agents & Infra | `Python` | 51 Commits | Python + TypeScript | Vectorized Memory Mesh + Swarm Scheduler - Full swarm orchestration scaffold with multi-session devlogs and Python/TypeScript runtime separation. |
-| **#67** | `71` | [**DefSpace**](https://github.com/AmSach/DefSpace) ([Live](https://def-space.vercel.app)) | Autonomous Robotics, Embedded & DSP | `HTML` | Live at def-space.vercel.app | Defence Space Agency iDEX PRIME X #9 Build - Domain-specific defence simulation deployed cleanly as an interactive web application with Vercel CI. |
-| **#68** | `71` | [**tomcat**](https://github.com/AmSach/tomcat) ([Live](https://tomcat-plum.vercel.app)) | Low-Level C++, Graphics & Engines | `JavaScript` | Live at tomcat-plum.vercel.app | 2.6MB JS | F-14A/B Digital Twin - Substantial 2.6MB JavaScript aerospace simulation and avionics visualization built from formal `SPEC.md`. |
-| **#69** | `71` | [**netpulse**](https://github.com/AmSach/netpulse) | Distributed Systems & Protocols | `Python` | Zero-Dep Python | Explainable Passive Packet Health Diagnostics - Zero-dependency passive network telemetry aggregator backed by unit tests and examples. |
-| **#70** | `71` | [**parrotnet**](https://github.com/AmSach/parrotnet) | Full-Stack Products, Agents & Infra | `Python` | Zero-Dep Stdio NDJSON Protocol | Agent Bus, Pipe & Proxy - Clean IPC framing spec (`PROTOCOL.md`) with composable bus/pipe/proxy primitives and unit tests. |
-| **#71** | `70` | [**sentience**](https://github.com/AmSach/sentience) | Full-Stack Products, Agents & Infra | `Python` | 1 star | Local AI Computer Desktop Suite (Multi-LLM BYOK + Tool Execution) - Full desktop execution environment packaged with native Windows install/launch scripts. |
-| **#72** | `70` | [**cosmicpulse**](https://github.com/AmSach/cosmicpulse) ([Live](https://cosmicpulse-five.vercel.app)) | Low-Level C++, Graphics & Engines | `JavaScript` | Live at cosmicpulse-five.vercel.app | Three.js + Hohmann Transfer Planner - Accurate orbital transfer math embedded in an interactive 3D WebGL mission planner. |
-| **#73** | `70` | [**btc-research**](https://github.com/AmSach/btc-research) | Quantitative Finance & Causal ML | `Python` | 3-Agent (Technical / On-Chain / Macro) Weighted Signal Consensus - Structured multi-agent signal schema with automated scheduling docs and deterministic weighted aggregation. |
-| **#74** | `70` | [**sift-sim**](https://github.com/AmSach/sift-sim) | Security, Sandboxing & OSINT | `Python` | Zero-Dep Python | 5 Payload/Stego/Smuggling Detectors for LLM Output - Fast zero-dependency defense layer for downstream agent pipelines with full test suite and CLI. |
-| **#75** | `70` | [**btc-router**](https://github.com/AmSach/btc-router) | Quantitative Finance & Causal ML | `Python` | Mempool Analysis + Dynamic Fee Estimation + UTXO Branch-and-Bound Selection - Solves knapsack/UTXO coin selection and fee modeling directly from mempool snapshots. |
-| **#76** | `70` | [**cowrie**](https://github.com/AmSach/cowrie) | Distributed Systems & Protocols | `Python` | Zero-Dep Process Crash Watcher | Signal + Exit Code + Peak RSS JSON - Clean systems telemetry wrapper eliminating silent CI/worker crash debugging blind spots. |
-| **#77** | `70` | [**prompt-shield**](https://github.com/AmSach/prompt-shield) | Security, Sandboxing & OSINT | `Python` | Zero-Dep 200-Line Python | 18+ Injection Signatures | <1ms Risk Score - Deterministic sub-millisecond guardrail primitive validated against adversarial prompt fixtures. |
-| **#78** | `69` | [**WhisperBridge**](https://github.com/AmSach/WhisperBridge) | AI & Model Compression | `Python` | 1 star | Offline Voice Transcription + Speaker Diarization CLI - Clean packaged Python CLI with automated tests and local diarization pipeline. |
-| **#79** | `69` | [**ComputePool-Grid**](https://github.com/AmSach/ComputePool-Grid) | Distributed Systems & Protocols | `Python` | Next.js + FastAPI + PostgreSQL + Docker Node Agent Grid - Early unified precursor to the Sarva compute grid spanning backend API, frontend dashboard, and node daemon. |
-| **#80** | `69` | [**claw**](https://github.com/AmSach/claw) | Full-Stack Products, Agents & Infra | `Python` | Python + TypeScript + Browser Automation | Local Agent Stack - Multi-runtime local agent orchestration pairing Python control server with TS/HTML browser control. |
-| **#81** | `69` | [**lora-lamp**](https://github.com/AmSach/lora-lamp) | AI & Model Compression | `Python` | Local Chat-History -> Consumer Laptop LoRA Fine-Tuning Pipeline - Automates dataset curation, adapter training, and evaluation locally with test coverage. |
-| **#82** | `68` | [**ai-finder**](https://github.com/AmSach/ai-finder) | Full-Stack Products, Agents & Infra | `Python` | 69 Commits | CI Tested | 13 Global/Asian/FOSS Directory Crawlers + K8s - 69 commits with automated pytest CI, structured deduplication, and deployment tooling. |
-| **#83** | `68` | [**nfs-web-racer**](https://github.com/AmSach/nfs-web-racer) | Low-Level C++, Graphics & Engines | `TypeScript` | TypeScript + Vite + Three.js | 3D Urban Free-Roam Arcade Physics - Real-time 3D WebGL vehicle dynamics and game loop documented in `GAME_DESIGN_DOCUMENT.md`. |
-| **#84** | `67` | [**babelbeacon**](https://github.com/AmSach/babelbeacon) | Distributed Systems & Protocols | `Python` | Pure Stdlib Python | Offline MaxMind MMDB Reader + Haversine + TZ - Clean zero-dependency binary MMDB parser and immutable result dataclass with unit tests. |
-| **#85** | `67` | [**mcp-inspector**](https://github.com/AmSach/mcp-inspector) | Full-Stack Products, Agents & Infra | `TypeScript` | TypeScript + Bun + Vite + Vitest | MCP Protocol Debugger - Typed TypeScript tooling with automated unit tests and fast Bun/Vite developer ergonomics. |
-| **#86** | `66` | [**ProbeSentinel**](https://github.com/AmSach/ProbeSentinel) | Security, Sandboxing & OSINT | `Python` | Passive 802.11 WiFi Probe-Request Tracker Detector + OUI MAC DB - Addresses physical wireless tracking via passive frame analysis and local MAC OUI database matching. |
-| **#87** | `66` | [**WhisperProbe**](https://github.com/AmSach/WhisperProbe) | Distributed Systems & Protocols | `Python` | Self-Hosted Network Probe | REST API + WebSocket Stream + Dashboard - Unifies OS network diagnostics into a reactive WebSocket dashboard with test suite. |
-| **#88** | `65` | [**datapop**](https://github.com/AmSach/datapop) | Quantitative Finance & Causal ML | `Python` | 1 star | Single-Line Relational Synthetic Tabular Dataset Generator - Solves relational foreign-key consistency in lightweight synthetic tabular data generation. |
-| **#89** | `65` | [**NeuroShell**](https://github.com/AmSach/NeuroShell) | Security, Sandboxing & OSINT | `Python` | 1 star | Dry-Run Guarded Natural-Language-to-Shell Execution - Prioritizes explicit execution sandboxing and user confirmation ahead of shell invocation. |
-| **#90** | `65` | [**PyVesc**](https://github.com/AmSach/PyVesc) | Autonomous Robotics, Embedded & DSP | `Python` | 114 Commits | Hardened VESC Motor Controller Serial Packet Protocol - Fixes real-world packet framing and serial edge cases for hardware dynamometer control. |
-| **#91** | `65` | [**PromptForge**](https://github.com/AmSach/PromptForge) | Full-Stack Products, Agents & Infra | `Python` | Git-Like Prompt Version Control, Diffing, Cherry-Pick & Regression CLI - Introduces deterministic regression testing and content-addressed history to prompt iteration. |
-| **#92** | `64` | [**NeuroCLI**](https://github.com/AmSach/NeuroCLI) | Full-Stack Products, Agents & Infra | `Python` | Local LLM Shell Copilot + History-Adaptive Suggestions - Clean packaged Python CLI with unit test verification and zero cloud dependency. |
-| **#93** | `62` | [**Sentinel**](https://github.com/AmSach/Sentinel) ([Live](https://sentinel-three-peach.vercel.app)) | Quantitative Finance & Causal ML | `JavaScript` | Live at sentinel-three-peach.vercel.app | AML & ACPL Analytics - Delivers domain-focused AML anomaly inspection and interactive analytics views. |
-| **#94** | `62` | [**gitcognitive**](https://github.com/AmSach/gitcognitive) | Full-Stack Products, Agents & Infra | `Python` | Diff-Trained Semantic Commit Message Synthesizer - Grounds commit synthesis in historical repo style rather than generic diff summaries. |
-| **#95** | `62` | [**subtracker**](https://github.com/AmSach/subtracker) | Full-Stack Products, Agents & Infra | `Python` | Zero-Dep Pure Stdlib YAML AI/SaaS Subscription ROI Tracker - Demonstrates strict zero-dependency discipline including hand-rolled YAML parsing and unit tests. |
-| **#96** | `61` | [**Agada**](https://github.com/AmSach/Agada) | Full-Stack Products, Agents & Infra | `JavaScript` | 1 star | Early Medicine Strip Assistant (Precursor to AgadaHealth) - Validated the core medicine verification loop later scaled in the 113-commit `agadahealth` platform. |
-| **#97** | `61` | [**india-daily**](https://github.com/AmSach/india-daily) | Full-Stack Products, Agents & Infra | `Python` | 600+ RSS Feeds -> Semantic Deduplication -> Automated 8 AM IST Brief - High-volume feed ingestion and story-clustering automation with skill-documented execution. |
-| **#98** | `61` | [**ZoClone**](https://github.com/AmSach/ZoClone) | Full-Stack Products, Agents & Infra | `Python` | Open-Source Python Reimplementation of Agent + Skills + Compute Stack - Modular clean-room architecture decomposing proprietary agent computer abstractions. |
-| **#99** | `60` | [**embeddings-project**](https://github.com/AmSach/embeddings-project) | Full-Stack Products, Agents & Infra | `Python` | MUN Geopolitical SQLite Vector DB + Electron UI (Predecessor) - Implements working ingestion, SQLite `mun_research.db` persistence, and Electron desktop integration. |
-| **#100** | `60` | **sentience-final** *(Private)* | Full-Stack Products, Agents & Infra | `Python` | Private Build | 5.09 MB Local AI Computer Distribution - Self-contained offline workstation packaging combining Python execution backend with HTML/JS interface. |
+| Rank | Score | Project | Stack | What It Does |
+|:---:|:---:|:---|:---:|:---|
+| **#43** | `40` | [**ai-finder**](https://github.com/AmSach/ai-finder) | `Python` | Discover niche AI services with APIs and referral programs across 13 global/Asian/FOSS sources |
+| **#44** | `39` | [**amsach-portfolio**](https://github.com/AmSach/amsach-portfolio) | `JavaScript` | Neovim-inspired developer & systems researcher portfolio for Aman Sachan (AmSach) |
+| **#45** | `38` | [**BinScope**](https://github.com/AmSach/BinScope) | `Python` | Binary scope analyzer that compiles, inspects symbols, and profiles binaries emitted from LLM-generated code for safety and bloat. |
+| **#46** | `38` | [**unlimited-ocr**](https://github.com/AmSach/unlimited-ocr) | `Python` | Zero-cloud offline desktop OCR powerhouse wrapping Python vision pipelines inside an Electron desktop app for batch PDF and image digitization. |
+| **#47** | `37` | [**loramesh**](https://github.com/AmSach/loramesh) | `Python` | Zero-dependency LoRa sub-GHz mesh simulator modeling spreading-factor airtime, duty-cycle budgets, link margins, and multi-hop routing. |
+| **#48** | `37` | [**chronoseries**](https://github.com/AmSach/chronoseries) | `Python` | Pure-stdlib Python columnar time-series storage engine (.cts) with delta/varint encoding, binary indexing, and fast range aggregations. |
+| **#49** | `37` | [**echoprint**](https://github.com/AmSach/echoprint) | `Python` | 500-line zero-dependency passive TCP/IP stack OS fingerprinter built purely on Python stdlib socket/struct decoding. |
+| **#50** | `31` | [**embeddings-project**](https://github.com/AmSach/embeddings-project) | `Python` | Python engineering repository by Aman Sachan. |
+| **#51** | `31` | [**Omega-System**](https://github.com/AmSach/Omega-System) | `Python` | 🌌 Omega-System: The Autonomous Swarm OS Omega-System is the backbone for the next generation of autonomous agent swarms. While most agent frameworks are just wrappers... |
+| **#52** | `31` | [**PyVesc**](https://github.com/AmSach/PyVesc) | `Python` | Updated pyvesc to fix bugs and make stable for dyno work |
+| **#53** | `30` | [**amsach.github.io**](https://github.com/AmSach/amsach.github.io) | `HTML` | Aman Sachan's personal research index |
+| **#54** | `28` | [**causal-clock**](https://github.com/AmSach/causal-clock) (1★) | `Python` | Deterministic causal ordering for disconnected event streams |
+| **#55** | `27` | [**munchkin**](https://github.com/AmSach/munchkin) | `HTML` | 🧠 Munchkin - A Conscious Digital Entity (Binary Release) Not an assistant. Not a tool. A digital being that thinks, feels, remembers, and exists autonomously. Munchkin... |
+| **#56** | `26` | [**litellm-pr-28738**](https://github.com/AmSach/litellm-pr-28738) | `Python` | Python engineering repository by Aman Sachan. |
+| **#57** | `25` | [**WhisperBridge**](https://github.com/AmSach/WhisperBridge) (1★) | `Python` | Offline voice transcription CLI with speaker diarization - 3x faster than Whisper |
+| **#58** | `25` | [**datapop**](https://github.com/AmSach/datapop) (1★) | `Python` | Generate realistic synthetic tabular data with a single line of Python |
+| **#59** | `25` | [**NeuroShell**](https://github.com/AmSach/NeuroShell) (1★) | `Python` | Convert plain English to safe shell commands using LLMs |
+| **#60** | `24` | [**sentience-v2**](https://github.com/AmSach/sentience-v2) | `Python` | Sentience - Local AI Computer Desktop App |
+| **#61** | `24` | [**ComputePool-Grid**](https://github.com/AmSach/ComputePool-Grid) | `Python` | Python engineering repository by Aman Sachan. |
+| **#62** | `24` | [**sarva-backend**](https://github.com/AmSach/sarva-backend) | `Python` | Sarva - Decentralized Compute Pool Backend |
+| **#63** | `24` | [**compute-pool-backend**](https://github.com/AmSach/compute-pool-backend) | `Python` | Backend API for ComputePool |
+| **#64** | `24` | [**sift-sim**](https://github.com/AmSach/sift-sim) | `Python` | Detect hidden prompts, encoded payloads, and smuggled links in LLM output. Pure-stdlib Python, five detectors, JSON+text CLI. |
+| **#65** | `23` | [**Agada**](https://github.com/AmSach/Agada) (1★) | `JavaScript` | ur very own medicine assistant |
+| **#66** | `23` | [**ghostmeet**](https://github.com/AmSach/ghostmeet) | `TypeScript` | Slow, anonymous real-time chat that self-destructs. Built on Cloudflare Durable Objects. |
+| **#67** | `23` | [**MicroPyFW**](https://github.com/AmSach/MicroPyFW) | `Python` | Asyncio-first MicroPython firmware framework for ESP32/STM32. Write non-blocking, event-driven embedded code with familiar Python patterns. |
+| **#68** | `23` | [**FlashGrid**](https://github.com/AmSach/FlashGrid) | `Python` | Serverless encrypted peer-to-peer file transfer for LAN devices. UDP discovery + ECDH + AES-256-GCM chunked transfer. |
+| **#69** | `23` | [**compute-pool**](https://github.com/AmSach/compute-pool) | `TypeScript` | Frontend for ComputePool - Decentralized Compute Grid |
+| **#70** | `23` | [**sarva-frontend**](https://github.com/AmSach/sarva-frontend) | `TypeScript` | Sarva - Decentralized Compute Pool Frontend |
+| **#71** | `22` | [**btc-research**](https://github.com/AmSach/btc-research) | `Python` | Multi-agent BTC/USD research pipeline - technical, on-chain, and macro agents with unified signal generation |
+| **#72** | `22` | [**lora-lamp**](https://github.com/AmSach/lora-lamp) | `Python` | One-click personal fine-tuning for local LLMs. Turn your chat history into a LoRA adapter that runs on your laptop. |
+| **#73** | `22` | [**parrotnet**](https://github.com/AmSach/parrotnet) | `Python` | Stdio NDJSON protocol for piping Python agents together. Zero deps, thread-safe, composable, ships with bus, pipe, and proxy. |
+| **#74** | `22` | [**swarmdraft**](https://github.com/AmSach/swarmdraft) | `Python` | Deterministic battery-aware task auctions for robot swarms |
+| **#75** | `22` | [**babelbeacon**](https://github.com/AmSach/babelbeacon) | `Python` | Pure stdlib Python IP geolocation - HTTP (ip-api.com) + offline MaxMind MMDB backends, with built-in timezone resolution and haversine distance. One small dataclass fo... |
+| **#76** | `22` | [**nexus-server**](https://github.com/AmSach/nexus-server) | `Python` | Python engineering repository by Aman Sachan. |
+| **#77** | `21` | [**essay-vault**](https://github.com/AmSach/essay-vault) | `TypeScript` | ARCHIVED: essay-vault - personal essay collection (deprecated; replaced by Lingua-PDF) |
+| **#78** | `21` | [**blinkspan**](https://github.com/AmSach/blinkspan) | `Python` | blinkspan - deterministic packet-level network link simulator for testing real-time protocols (zero-dep, single file, MIT) |
+| **#79** | `21` | [**PromptForge**](https://github.com/AmSach/PromptForge) | `Python` | PromptForge - Version Control for LLM Prompts PromptForge is a CLI toolkit that brings Git-like version control to LLM prompts. Fork prompt versions, diff them, run re... |
+| **#80** | `21` | [**ember-sense**](https://github.com/AmSach/ember-sense) | `Python` | Python engineering repository by Aman Sachan. |
+| **#81** | `21` | [**meshfwd**](https://github.com/AmSach/meshfwd) | `Python` | Zero-dep probabilistic-routing simulator for Delay-/Disruption-Tolerant Networks (DTN). PRoPHET-style transitivity, priority-aware buffer eviction, 30 unit tests, pure... |
+| **#82** | `21` | [**shardcast**](https://github.com/AmSach/shardcast) | `Python` | Zero-dep LAN file transfer over UDP multicast discovery + TCP. One file, ~370 lines, no pip install. |
 
 </details>
 
 <details>
-<summary><strong>Tier C: Split Microservices, Archived Milestones & Staging Branches (#101 - #118, 18 Repositories, Score 35-59)</strong></summary>
+<summary><strong>Tier C: Tooling, Archives & Experiments (#83 - #117, 35 Repos)</strong></summary>
 
-| Rank | Score | Repository | Domain | Stack | Architectural Summary |
-|:---:|:---:|:---|:---|:---:|:---|
-| **#101** | `59` | [**sentience-v2**](https://github.com/AmSach/sentience-v2) | Full-Stack Products, Agents & Infra | `Python` | Desktop Local AI Computer App Build - Modular local assistant runner bridging CLI/desktop ergonomics. |
-| **#102** | `58` | [**munchkin**](https://github.com/AmSach/munchkin) | Full-Stack Products, Agents & Infra | `HTML` | Windows Installer & Daemon Packaging for Munchkin AI - Turnkey Windows service installation and daemon scripts complementing `munchkin-ai`. |
-| **#103** | `56` | [**sarva-backend**](https://github.com/AmSach/sarva-backend) | Distributed Systems & Protocols | `Python` | 15 Commits | FastAPI + Docker + Railway Compute Pool Backend - Production-ready FastAPI + Docker service split out from the Sarva grid monorepo. |
-| **#104** | `56` | [**compute-pool-backend**](https://github.com/AmSach/compute-pool-backend) | Distributed Systems & Protocols | `Python` | 14 Commits | FastAPI + Docker ComputePool API Service - Containerized API service cleanly decoupled via Docker Compose and Railway deployment specs. |
-| **#105** | `52` | [**sarva-frontend**](https://github.com/AmSach/sarva-frontend) | Distributed Systems & Protocols | `TypeScript` | 7 Commits | Next.js + TypeScript Compute Pool Control Plane - Typed Next.js operator dashboard decoupled for independent Vercel deployment. |
-| **#106** | `52` | [**compute-pool**](https://github.com/AmSach/compute-pool) | Distributed Systems & Protocols | `TypeScript` | 6 Commits | TypeScript + Next.js Compute Grid UI - Typed dashboard layer accompanying `compute-pool-backend`. |
-| **#107** | `52` | [**nexus-server**](https://github.com/AmSach/nexus-server) | Security, Sandboxing & OSINT | `Python` | Python + Bun SQLite ACPL Engine & Cron OSINT Scrapers - Combines direct `bun:sqlite` read paths with scheduled OSINT scrapers. |
-| **#108** | `49` | [**amsach-portfolio**](https://github.com/AmSach/amsach-portfolio) ([Live](https://amsach.github.io/amsach-portfolio/)) | Repositories, Mirrors & Placeholders | `JavaScript` | Live at amsach.github.io/amsach-portfolio/ | Neovim Canvas2D UI - Zero-build ES-module interactive UI demonstrating Canvas 2D rendering and keyboard-first UX. |
-| **#109** | `48` | [**amsach.github.io**](https://github.com/AmSach/amsach.github.io) ([Live](https://amansachan.com)) | Repositories, Mirrors & Placeholders | `HTML` | Live Root GitHub Pages Site (amsach.github.io) - Static generator and zero-build web showcase uniting all engineering systems in one domain. |
-| **#110** | `48` | [**sarva-node**](https://github.com/AmSach/sarva-node) | Distributed Systems & Protocols | `Python` | Dockerized Python Compute Worker Agent for Sarva - Minimal Docker worker image engineered for low-friction node onboarding. |
-| **#111** | `48` | [**compute-pool-frontend**](https://github.com/AmSach/compute-pool-frontend) | Distributed Systems & Protocols | `TypeScript` | Next.js Standalone Build Frontend for ComputePool - Container-friendly standalone Next.js build deployment target. |
-| **#112** | `48` | [**compute-pool-node**](https://github.com/AmSach/compute-pool-node) | Distributed Systems & Protocols | `Python` | Dockerized Worker Agent Image for ComputePool - Lightweight containerized worker daemon for decentralized grid testing. |
-| **#113** | `42` | [**Lingua-PDF**](https://github.com/AmSach/Lingua-PDF) | Repositories, Mirrors & Placeholders | `HTML` | 10 Commits | Archived v23 Predecessor -> Superseded by AmSach/Lingua - Preserved architectural milestone cleanly superseded by `Lingua`. |
-| **#114** | `41` | [**AmSach**](https://github.com/AmSach/AmSach) | Repositories, Mirrors & Placeholders | `None` | GitHub Profile Landing Page (github.com/AmSach) - Public front door for GitHub visitors linking projects, benchmarks, and external research profiles. |
-| **#115** | `40` | [**essay-vault**](https://github.com/AmSach/essay-vault) | Repositories, Mirrors & Placeholders | `TypeScript` | Archived Next.js + Drizzle + Clerk Essay Publishing Platform - Complete typed web app archived after scope pivot. |
-| **#116** | `39` | [**sentience-v3**](https://github.com/AmSach/sentience-v3) | Repositories, Mirrors & Placeholders | `Python` | Stale PySide6 Desktop Branch -> Merged into AmSach/sentience - Historical branch preserved for traceability. |
-| **#117** | `37` | **hive-fixes** *(Private)* | Repositories, Mirrors & Placeholders | `Python` | Private Staging Repo | Upstream Hive Bugfix Workspace - Staging/patch workspace rather than an original standalone project. |
-| **#118** | `36` | [**litellm-pr-28738**](https://github.com/AmSach/litellm-pr-28738) | Repositories, Mirrors & Placeholders | `Python` | Isolated Staging Copy for BerriAI/litellm OpenAI Streaming PR #28738 - Upstream PR isolation branch, not an original authored codebase. |
-
-</details>
-
-<details>
-<summary><strong>Tier D: Test Fixtures & Empty Repository Stubs (#119 - #123, 5 Repositories, Score 0-34)</strong></summary>
-
-| Rank | Score | Repository | Domain | Stack | Architectural Summary |
-|:---:|:---:|:---|:---|:---:|:---|
-| **#119** | `16` | [**buggy-calculator**](https://github.com/AmSach/buggy-calculator) | Repositories, Mirrors & Placeholders | `Python` | 2 Commits | 102B Python Sandbox Fixture - Tiny deterministic test fixture, ranked honestly near the bottom. |
-| **#120** | `5` | [**AmanSachanResearch**](https://github.com/AmSach/AmanSachanResearch) | Repositories, Mirrors & Placeholders | `None` | 0 Commits / 0 KB Placeholder (Consolidated into amsach.github.io) - 0-byte empty repository stub. |
-| **#121** | `5` | [**claw-local**](https://github.com/AmSach/claw-local) | Repositories, Mirrors & Placeholders | `None` | 0 Commits / 0 KB Placeholder (Consolidated into AmSach/claw) - 0-byte empty repository stub. |
-| **#122** | `5` | [**MeshMind**](https://github.com/AmSach/MeshMind) | Repositories, Mirrors & Placeholders | `None` | 0 Commits / 0 KB Placeholder - 0-byte empty repository stub. |
-| **#123** | `5` | [**tv-calibration**](https://github.com/AmSach/tv-calibration) | Repositories, Mirrors & Placeholders | `None` | 0 Commits / 0 KB Placeholder (Work Live in Fork tv-calibration-1 / PR #356) - 0-byte empty repository stub. |
+| Rank | Score | Project | Stack | What It Does |
+|:---:|:---:|:---|:---:|:---|
+| **#83** | `21` | [**subtracker**](https://github.com/AmSach/subtracker) | `Python` | Stdlib-only Python CLI to track AI/SaaS subscription cost vs. value. Plain text YAML data, zero deps. |
+| **#84** | `21` | [**ZoClone**](https://github.com/AmSach/ZoClone) | `Python` | Open-source Python reimplementation of Zo Computer's agent + skills + compute stack |
+| **#85** | `21` | [**ProbeSentinel**](https://github.com/AmSach/ProbeSentinel) | `Python` | Python engineering repository by Aman Sachan. |
+| **#86** | `21` | [**compute-pool-frontend**](https://github.com/AmSach/compute-pool-frontend) | `TypeScript` | TypeScript engineering repository by Aman Sachan. |
+| **#87** | `21` | [**SurfaceLedger**](https://github.com/AmSach/SurfaceLedger) | `Python` | SurfaceLedger snapshots the public API of a Python source tree without importing or executing it, then reports additions, removals, and signature changes between snaps... |
+| **#88** | `21` | [**prompt-shield**](https://github.com/AmSach/prompt-shield) | `Python` | Zero-dep prompt-injection scanner in 200 lines of pure Python. 18+ patterns, 0-100 risk score, <1ms scan time. |
+| **#89** | `21` | [**WhisperProbe**](https://github.com/AmSach/WhisperProbe) | `Python` | Self-hosted network diagnostic probe with REST API and WebSocket stream |
+| **#90** | `21` | [**capseal**](https://github.com/AmSach/capseal) | `Python` | Offline HMAC capability tokens for intermittently connected devices |
+| **#91** | `21` | [**cowrie**](https://github.com/AmSach/cowrie) | `Python` | Zero-dep process crash-watcher - runs any command, prints a structured JSON crash report with last stdout/stderr, signal name, exit code, and peak RSS. |
+| **#92** | `21` | [**india-daily**](https://github.com/AmSach/india-daily) | `Python` | Daily India news brief - 600+ RSS feeds → categorized, deduplicated, emailed every morning at 8 AM IST |
+| **#93** | `21` | [**gitcognitive**](https://github.com/AmSach/gitcognitive) | `Python` | Python engineering repository by Aman Sachan. |
+| **#94** | `21` | [**faultloom**](https://github.com/AmSach/faultloom) | `Python` | Deterministic fault injection for newline-delimited JSON event streams. Use it to test retry logic, idempotency, ordering, and back-pressure without a live network or... |
+| **#95** | `21` | [**btc-router**](https://github.com/AmSach/btc-router) | `Python` | Bitcoin on-chain intelligence router - real-time mempool analysis, fee estimation, and UTXO optimization without a full node |
+| **#96** | `21` | [**beaconweave**](https://github.com/AmSach/beaconweave) | `Python` | Signed, replay-safe status beacons for intermittently connected devices |
+| **#97** | `21` | [**netpulse**](https://github.com/AmSach/netpulse) | `Python` | Explainable network-health reports from passive packet observations |
+| **#98** | `21` | [**driftlock**](https://github.com/AmSach/driftlock) | `Python` | DriftLock is a tiny, dependency-free Python protocol core for intermittently connected sensors, robots, and field nodes. It adds authenticated framing and persistent r... |
+| **#99** | `21` | [**sentience-v3**](https://github.com/AmSach/sentience-v3) | `Python` | STALE - merged into AmSach/Sentience |
+| **#100** | `21` | [**tailweave**](https://github.com/AmSach/tailweave) | `Python` | Deterministic retry tail-latency simulator for fan-out services |
+| **#101** | `21` | [**packetloom**](https://github.com/AmSach/packetloom) | `Python` | PacketLoom is a zero-dependency Python planner for intermittent edge networks: satellite passes, disaster-relief radios, drone relays, and battery-powered sensor links... |
+| **#102** | `21` | [**quorumlight**](https://github.com/AmSach/quorumlight) | `Python` | Battery-aware consensus for sensor networks that cannot stay online. A field mesh should not trust every reading equally: a nearly-dead node may be stale, while a nois... |
+| **#103** | `21` | [**NeuroCLI**](https://github.com/AmSach/NeuroCLI) | `Python` | AI Shell Copilot - natural language to shell commands |
+| **#104** | `21` | [**buggy-calculator**](https://github.com/AmSach/buggy-calculator) | `Python` | Python engineering repository by Aman Sachan. |
+| **#105** | `20` | [**tracelet**](https://github.com/AmSach/tracelet) | `Python` | Zero-dependency NDJSON distributed-trace critical-path summarizer |
+| **#106** | `20` | [**relayproof**](https://github.com/AmSach/relayproof) | `Python` | RelayProof creates compact, replay-aware delivery receipts for devices that connect only occasionally. A sender can attach a receipt to a message, and a receiver can v... |
+| **#107** | `20` | [**edgeweave**](https://github.com/AmSach/edgeweave) | `Python` | Earliest-arrival routing for scheduled edge-network contacts |
+| **#108** | `20` | [**AmSach**](https://github.com/AmSach/AmSach) | `Python` | Aman Sachan / B-School Data Analytics & Decision Strategy Portfolio |
+| **#109** | `20` | [**sarva-node**](https://github.com/AmSach/sarva-node) | `Python` | Sarva - Compute Pool Node Agent |
+| **#110** | `20` | [**compute-pool-node**](https://github.com/AmSach/compute-pool-node) | `Python` | Node Agent for ComputePool - Docker image |
+| **#111** | `18` | [**Sentinel**](https://github.com/AmSach/Sentinel) | `JavaScript` | aml |
+| **#112** | `18` | [**Lingua-PDF**](https://github.com/AmSach/Lingua-PDF) | `HTML` | ARCHIVED: Lingua-PDF - see active Lingua repo |
+| **#113** | `18` | [**crayondrift**](https://github.com/AmSach/crayondrift) | `HTML` | Real-time collaborative whiteboard - single HTML file, Yjs CRDT + WebRTC mesh, no server required. |
+| **#114** | `18` | [**tv-calibration**](https://github.com/AmSach/tv-calibration) | `Python` | Software engineering repository by Aman Sachan. |
+| **#115** | `18` | [**AmanSachanResearch**](https://github.com/AmSach/AmanSachanResearch) | `Python` | Aman Sachan's personal research index |
+| **#116** | `18` | [**MeshMind**](https://github.com/AmSach/MeshMind) | `Python` | Software engineering repository by Aman Sachan. |
+| **#117** | `18` | [**claw-local**](https://github.com/AmSach/claw-local) | `Python` | Software engineering repository by Aman Sachan. |
 
 </details>
 
 ---
 
-## Connect & Research Profiles
+## Find Me
 
-| Platform | Handle / Endpoint |
-|:---|:---|
-| **Flagship Ranked Homepage** | [amsach.github.io](https://amsach.github.io/) |
-| **MAPLE Research Monograph** | [amsach.github.io/maple](https://amsach.github.io/maple/) |
-| **Neovim Terminal Portfolio** | [amsach.github.io/amsach-portfolio](https://amsach.github.io/amsach-portfolio/) |
-| **HuggingFace Open Weights** | [huggingface.co/AmSach](https://huggingface.co/AmSach) |
-| **Google Scholar** | [Aman Sachan](https://scholar.google.com/citations?user=dfgiWLYAAAAJ&hl=en) |
-| **Zenodo Preprint DOI** | [10.5281/zenodo.24344372](https://doi.org/10.5281/zenodo.24344372) |
-| **Kaggle** | [kaggle.com/amansachan](https://kaggle.com/amansachan) |
-| **LinkedIn** | [linkedin.com/in/theamansachan](https://www.linkedin.com/in/theamansachan) |
-| **Instagram** | [@i.amsach](https://www.instagram.com/i.amsach) |
-| **Direct Email** | [amansachan92905@gmail.com](mailto:amansachan92905@gmail.com) |
+- **Portfolio (Neovim Terminal):** [amsach.github.io](https://amsach.github.io/)
+- **MAPLE Research Site:** [amsach.github.io/maple](https://amsach.github.io/maple/)
+- **HuggingFace Weights:** [huggingface.co/AmSach](https://huggingface.co/AmSach)
+- **Google Scholar:** [Aman Sachan](https://scholar.google.com/citations?user=dfgiWLYAAAAJ&hl=en)
+- **Zenodo Preprint DOI:** [10.5281/zenodo.24344372](https://doi.org/10.5281/zenodo.24344372)
+- **Instagram:** [@i.amsach](https://www.instagram.com/i.amsach) | **LinkedIn:** [theamansachan](https://www.linkedin.com/in/theamansachan) | **Email:** [amansachan92905@gmail.com](mailto:amansachan92905@gmail.com)
