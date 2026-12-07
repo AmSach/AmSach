@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="314" viewBox="0 0 1160 314" role="img" aria-label="Architecture Blueprint Matrix">
+  <rect width="1160" height="314" rx="18" fill="#F8F6F1" stroke="#D6D3CB" stroke-width="1"/>
+  <text x="26" y="34" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="800" letter-spacing="1.2">FLAGSHIP SYSTEMS MATRIX // HARD CONSTRAINTS, REAL BINARIES</text>
+  <text x="1134" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">All 117 public repos indexed at amsach.github.io</text>
+  
+  <g transform="translate(24, 58)">
+    <rect width="360" height="112" rx="10" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+    <rect x="0" y="0" width="360" height="4" rx="2" fill="#B45309"/>
+    <text x="14" y="24" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800" letter-spacing="0.8">01 / MOE SURGERY</text>
+    <text x="14" y="45" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800">MAPLE (+ qwen4/)</text>
+    <text x="14" y="66" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Cuts routed MoE experts via Hessian imatrix.</text>
+    <text x="14" y="84" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">+ Gemma4 26B: 9.92-&gt;4.75GB @ 52 TPS</text>
+    <text x="14" y="100" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">+ Qwen4 35B: 94% ARC-C on 6GB GPU</text>
+  </g>
+  <g transform="translate(398, 58)">
+    <rect width="360" height="112" rx="10" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+    <rect x="0" y="0" width="360" height="4" rx="2" fill="#047857"/>
+    <text x="14" y="24" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800" letter-spacing="0.8">02 / COMPRESSION</text>
+    <text x="14" y="45" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800">Middleout-Lattice</text>
+    <text x="14" y="66" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">WaveRC-2 SIMD range coder + Linear SA-IS.</text>
+    <text x="14" y="84" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">+ 5.03x Canterbury in 19.68 ms (378 MB/s)</text>
+    <text x="14" y="100" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">+ 7.18 Weissman beats Zstd/Brotli/LZMA</text>
+  </g>
+  <g transform="translate(772, 58)">
+    <rect width="360" height="112" rx="10" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+    <rect x="0" y="0" width="360" height="4" rx="2" fill="#0369A1"/>
+    <text x="14" y="24" fill="#0369A1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800" letter-spacing="0.8">03 / PURE C++ 3D</text>
+    <text x="14" y="45" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800">Attempt 3D Engine</text>
+    <text x="14" y="66" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Custom rasterizer, AI, vehicle &amp; audio.</text>
+    <text x="14" y="84" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">+ 400 KB standalone Win32 FPS binary</text>
+    <text x="14" y="100" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">+ Zero Unreal/Unity/SDL dependencies</text>
+  </g>
+  <g transform="translate(24, 182)">
+    <rect width="360" height="112" rx="10" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+    <rect x="0" y="0" width="360" height="4" rx="2" fill="#6D28D9"/>
+    <text x="14" y="24" fill="#6D28D9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800" letter-spacing="0.8">04 / ROS2 SLAM</text>
+    <text x="14" y="45" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800">VoxelNav + GhostPilot</text>
+    <text x="14" y="66" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">3D semantic voxel costmap + VINS-Mono.</text>
+    <text x="14" y="84" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">+ &lt;100ms Jetson Nano nav frame latency</text>
+    <text x="14" y="100" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">+ IIT Bombay &amp; IIT Kanpur Podiums</text>
+  </g>
+  <g transform="translate(398, 182)">
+    <rect width="360" height="112" rx="10" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+    <rect x="0" y="0" width="360" height="4" rx="2" fill="#B45309"/>
+    <text x="14" y="24" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800" letter-spacing="0.8">05 / NEURAL ODE</text>
+    <text x="14" y="45" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800">CMF-Infinity + KVQuant</text>
+    <text x="14" y="66" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Continuous meaning trajectories dz/dt=F.</text>
+    <text x="14" y="84" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">+ 149 files + C++ integrator + PyTorch</text>
+    <text x="14" y="100" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">+ INT2/INT4 KV shrink (70B on 8GB RAM)</text>
+  </g>
+  <g transform="translate(772, 182)">
+    <rect width="360" height="112" rx="10" fill="#FFFFFF" stroke="#D6D3CB" stroke-width="1"/>
+    <rect x="0" y="0" width="360" height="4" rx="2" fill="#047857"/>
+    <text x="14" y="24" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800" letter-spacing="0.8">06 / AGENT &amp; QUANT</text>
+    <text x="14" y="45" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="800">SOS + HFT + DefSpace</text>
+    <text x="14" y="66" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">863-file Redis MCP OS + C++20 arbitrage.</text>
+    <text x="14" y="84" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">+ Lock-free HFT ring buffers &amp; SEC agent</text>
+    <text x="14" y="100" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">+ DefSpace DSA iDEX PRIME X #9 Build</text>
+  </g>
+</svg>
