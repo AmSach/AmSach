@@ -22,9 +22,9 @@
     <text x="150" y="70" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">WaveRC-2 SIMD C++</text>
 
     <rect x="276" width="128" height="80" rx="10" fill="#E0F2FE" stroke="#D6D3CB"/>
-    <text x="288" y="24" fill="#0369A1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">MERGED OSS</text>
-    <text x="288" y="53" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="900">59 PRs</text>
-    <text x="288" y="70" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">53 repos + 65 open</text>
+    <text x="288" y="24" fill="#0369A1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">UPSTREAM OSS</text>
+    <text x="288" y="53" fill="#0F172A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="900">182 PRs</text>
+    <text x="288" y="70" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">59 merged · 65 open</text>
 
     <rect x="414" width="122" height="80" rx="10" fill="#F1EFEA" stroke="#D6D3CB"/>
     <text x="426" y="24" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">PUBLIC CODE</text>
@@ -36,7 +36,7 @@
   <text x="46" y="294" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">PUBLISHED: Zenodo 10.5281/zenodo.24344372 | Kaggle 10.34740/KAGGLE/M/786779</text>
   <text x="46" y="311" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">LAUNCHES:  HN #50463281 | llama.cpp #31894 | IITB Techfest | iDEX #9</text>
 
-  <text x="34" y="346" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">UPSTREAM PRs: tensorflow/tensorflow (201k*) · microsoft/vscode (195k*) · lottie-web (32k*)</text>
+  <text x="34" y="346" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">UPSTREAM PRs: tensorflow · vscode · redis · kubernetes · go · rust · node · qbittorrent</text>
   <text x="34" y="366" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SITE: https://amsach.github.io/ (Neovim Portfolio indexing all 117 public repos)</text>
 
   <text x="612" y="48" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" letter-spacing="1.2">CONSTRAINTS BROKEN // VERIFIED RECEIPTS</text>

@@ -7,12 +7,15 @@ ASSETS = OUT_ROOT / "assets"
 ASSETS.mkdir(parents=True, exist_ok=True)
 
 data = json.loads((SCRATCH / "clean_public_catalog.json").read_text(encoding="utf-8"))
+all_ext_prs = json.loads((SCRATCH / "all_ext_prs.json").read_text(encoding="utf-8"))
 ranked = data["ranked"]
-merged_prs = data["ext_merged"]  # Already sorted by upstream repo stars desc
-open_prs = data["ext_open"]      # Already sorted by upstream repo stars desc
+merged_prs = [p for p in all_ext_prs if p["state"] == "MERGED"]
+open_prs = [p for p in all_ext_prs if p["state"] == "OPEN"]
+submitted_prs = [p for p in all_ext_prs if p["state"] == "CLOSED"]
 stats = data.get("stats", {})
 
 merged_repos = len({p["repo"] for p in merged_prs})
+total_ext_repos = len({p["repo"] for p in all_ext_prs})
 cal_total = stats.get("contributionCalendar", {}).get("totalContributions", 1083)
 
 def clean(text: str) -> str:
@@ -105,9 +108,9 @@ def make_hero_svg(mode: str) -> str:
     <text x="150" y="70" fill="{p['dim']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">WaveRC-2 SIMD C++</text>
 
     <rect x="276" width="128" height="80" rx="10" fill="{p['cy_bg']}" stroke="{p['border']}"/>
-    <text x="288" y="24" fill="{p['cy']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">MERGED OSS</text>
-    <text x="288" y="53" fill="{p['fg']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="900">{len(merged_prs)} PRs</text>
-    <text x="288" y="70" fill="{p['dim']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">{merged_repos} repos + {len(open_prs)} open</text>
+    <text x="288" y="24" fill="{p['cy']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">UPSTREAM OSS</text>
+    <text x="288" y="53" fill="{p['fg']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="900">{len(all_ext_prs)} PRs</text>
+    <text x="288" y="70" fill="{p['dim']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">{len(merged_prs)} merged · {len(open_prs)} open</text>
 
     <rect x="414" width="122" height="80" rx="10" fill="{p['inset']}" stroke="{p['border']}"/>
     <text x="426" y="24" fill="{p['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">PUBLIC CODE</text>
@@ -119,7 +122,7 @@ def make_hero_svg(mode: str) -> str:
   <text x="46" y="294" fill="{p['em']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">PUBLISHED: Zenodo 10.5281/zenodo.24344372 | Kaggle 10.34740/KAGGLE/M/786779</text>
   <text x="46" y="311" fill="{p['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">LAUNCHES:  HN #50463281 | llama.cpp #31894 | IITB Techfest | iDEX #9</text>
 
-  <text x="34" y="346" fill="{p['dim']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">UPSTREAM PRs: tensorflow/tensorflow (201k*) · microsoft/vscode (195k*) · lottie-web (32k*)</text>
+  <text x="34" y="346" fill="{p['dim']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">UPSTREAM PRs: tensorflow · vscode · redis · kubernetes · go · rust · node · qbittorrent</text>
   <text x="34" y="366" fill="{p['dim']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SITE: https://amsach.github.io/ (Neovim Portfolio indexing all {len(ranked)} public repos)</text>
 
   <text x="612" y="48" fill="{p['em']}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" letter-spacing="1.2">CONSTRAINTS BROKEN // VERIFIED RECEIPTS</text>
@@ -195,6 +198,11 @@ all_merged_rows = "\n".join(
     f"| {i} | **{star_label(p['stars'])}** | [`{p['repo']}`](https://github.com/{p['repo']}) | [#{p['number']}]({p['url']}) | {clean(p['title']).replace('|', '/')} |"
     for i, p in enumerate(merged_prs, 1)
 )
+all_other_prs = sorted(open_prs + submitted_prs, key=lambda x: (x["stars"], x["state"] == "OPEN"), reverse=True)
+all_other_rows = "\n".join(
+    f"| {i} | **{star_label(p['stars'])}** | [`{p['repo']}`](https://github.com/{p['repo']}) | [#{p['number']}]({p['url']}) | `{'OPEN' if p['state']=='OPEN' else 'SUBMITTED'}` | {clean(p['title']).replace('|', '/')} |"
+    for i, p in enumerate(all_other_prs, 1)
+)
 
 md = f'''<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dossier-dark.svg" />
@@ -214,7 +222,7 @@ md = f'''<picture>
 If a 35B MoE model refuses to fit in a 6 GB laptop GPU, I surgically excise cold GGUF expert tensors until it runs at **41-101 tok/s in VRAM**. If Zstd, Brotli, and LZMA leave entropy on the table, I write a division-free SIMD range coder in C++. If a 3D survival shooter expects Unreal or Unity, I build the 3D rasterizer, physics, zombie AI, and positional WAV mixer in **400 KB of pure C++**.
 
 - **{len(ranked)} public repositories** ranked hardest-first in my interactive Neovim showcase -> **[amsach.github.io](https://amsach.github.io/)**
-- **{len(merged_prs)} merged upstream PRs** across {merged_repos} repos (`tensorflow/tensorflow`, `Chuyu-Team/Dism-Multi-language`, `thepowersgang/mrustc`, `openags/paper-search-mcp`, `bugsink`) + **{len(open_prs)} active open PRs** (`microsoft/vscode`, `airbnb/lottie-web`, `semgrep/semgrep`, `golang/tools`)
+- **{len(all_ext_prs)} upstream PRs** across {total_ext_repos} open-source projects (**{len(merged_prs)} merged**, **{len(open_prs)} open**, **{len(submitted_prs)} submitted**) spanning `tensorflow/tensorflow`, `microsoft/vscode`, `redis/redis`, `kubernetes/kubernetes`, `golang/go`, `rust-lang/rust`, `python/cpython`, `openssl/openssl`, `nodejs/node`, `rmartin16/qbittorrent-api`, `thepowersgang/mrustc`, `BerriAI/litellm`, and `semgrep`
 - **Published DOIs & Podiums:** Zenodo (`10.5281/zenodo.24344372`), Kaggle (`10.34740/KAGGLE/M/786779`), Show HN `#50463281`, `llama.cpp` `#31894`, IIT Bombay Techfest Runner-Up, IIT Kanpur Techkriti 2nd Runner-Up, ISRO Antariksh Top-50, IIM Bangalore & IIM Indore National Finalist
 
 <picture>
@@ -256,27 +264,37 @@ If a 35B MoE model refuses to fit in a 6 GB laptop GPU, I surgically excise cold
 
 ---
 
-## Upstream Open-Source Contributions (`{len(merged_prs)}` Merged, `{len(open_prs)}` Open)
+## Upstream Open-Source Contributions (`{len(all_ext_prs)}` PRs: `{len(merged_prs)}` Merged · `{len(open_prs)}` Open · `{len(submitted_prs)}` Submitted)
 
-Sorted strictly by upstream repository scale/adoption (`stars`):
+Sorted strictly by upstream repository scale/adoption (`stars`) with exact PR states:
 
-### High-Impact Merged & Active Open Upstream PRs
+### Highlighted Flagship Systems, Runtimes, Tools & Infrastructure PRs
 
 | Upstream Repo | Repo Scale | PR | State | Engineering Impact |
 |:---|:---:|:---:|:---:|:---|
 | [`tensorflow/tensorflow`](https://github.com/tensorflow/tensorflow) | **201.4k★** | [#117023](https://github.com/tensorflow/tensorflow/pull/117023) | `MERGED` | Prevented floating-point underflow in `sign()` by promoting `complex_abs` to `float64` inside `math_ops`. |
-| [`microsoft/vscode`](https://github.com/microsoft/vscode) | **195.5k★** | [#313804](https://github.com/microsoft/vscode/pull/313804) | `OPEN` | Fixed chat markdown link resolver to skip `#fragment`-only anchors instead of throwing false "File not found" errors. |
+| [`microsoft/vscode`](https://github.com/microsoft/vscode) | **195.5k★** | [#313804](https://github.com/microsoft/vscode/pull/313804) | `OPEN` | Fixed chat markdown link resolver to skip `#fragment`-only anchors instead of raising false "File not found" warnings. |
+| [`golang/go`](https://github.com/golang/go) | **139.6k★** | [#78988](https://github.com/golang/go/pull/78988), [#78970](https://github.com/golang/go/pull/78970) | `SUBMITTED` | Fixed O(n^2) quadratic string concatenation in `net/mail` `consumePhrase` and rejected non-IPv6 bracket hosts in `SplitHostPort`. |
+| [`kubernetes/kubernetes`](https://github.com/kubernetes/kubernetes) | **129.0k★** | [#138609](https://github.com/kubernetes/kubernetes/pull/138609) | `SUBMITTED` | Extended Kubernetes UID/GID validation bounds cleanly up to full `uint32` max (`0xffffffff`). |
+| [`nodejs/node`](https://github.com/nodejs/node) | **123.7k★** | [#63004](https://github.com/nodejs/node/pull/63004), [#62987](https://github.com/nodejs/node/pull/62987) | `SUBMITTED` | Added `writableObjectMode`/`writableNeedDrain` stream getters to `Http2ServerResponse` and fixed `util.inspect` numeric separators. |
+| [`rust-lang/rust`](https://github.com/rust-lang/rust) | **122.5k★** | [#155862](https://github.com/rust-lang/rust/pull/155862) | `SUBMITTED` | Fixed rustc compiler ICE/panic in SSA range propagation when assert target is self-dominating. |
+| [`python/cpython`](https://github.com/python/cpython) | **78.1k★** | [#149042](https://github.com/python/cpython/pull/149042), [#149039](https://github.com/python/cpython/pull/149039) | `SUBMITTED` | Replaced backtracking `http.cookies` regex with linear-time match and fixed `Bdb.clear_all_file_breaks` iterate-and-delete bug. |
+| [`redis/redis`](https://github.com/redis/redis) | **78.0k★** | [#15117](https://github.com/redis/redis/pull/15117) | `SUBMITTED` | Guarded `streamFreeNACK` calls in `rdb.c` with explicit NULL pointer checks. |
+| [`BerriAI/litellm`](https://github.com/BerriAI/litellm) | **64.6k★** | [#28738](https://github.com/BerriAI/litellm/pull/28738), [#28035](https://github.com/BerriAI/litellm/pull/28035) | `SUBMITTED` | Aligned synthetic streaming usage chunks (`choices:[]`) to OpenAI spec and guarded Langfuse callback params against `None`. |
+| [`run-llama/llama_index`](https://github.com/run-llama/llama_index) | **53.2k★** | [#22067](https://github.com/run-llama/llama_index/pull/22067) | `SUBMITTED` | Recorded missing `ToolMessage` records for frontend `tool_call_ids` across ag-ui workflow suspend boundaries. |
 | [`airbnb/lottie-web`](https://github.com/airbnb/lottie-web) | **32.8k★** | [#3203](https://github.com/airbnb/lottie-web/pull/3203) | `OPEN` | Added null-safety guard for `process` in `DataManager` web worker `onmessage` handler. |
-| [`Chuyu-Team/Dism-Multi-language`](https://github.com/Chuyu-Team/Dism-Multi-language) | **20.9k★** | [#1185](https://github.com/Chuyu-Team/Dism-Multi-language/pull/1185) | `MERGED` | Fixed English UI string correctness in core Windows DISM utility localization (`issue #1184`). |
+| [`openssl/openssl`](https://github.com/openssl/openssl) | **31.7k★** | [#30992](https://github.com/openssl/openssl/pull/30992) | `SUBMITTED` | Fixed BIGNUM context teardown ordering (`BN_CTX_end` before `BN_CTX_free`) inside `ossl_sm2_encrypt`. |
+| [`Chuyu-Team/Dism-Multi-language`](https://github.com/Chuyu-Team/Dism-Multi-language) | **20.9k★** | [#1185](https://github.com/Chuyu-Team/Dism-Multi-language/pull/1185) | `MERGED` | Fixed English localization strings inside core Windows DISM servicing toolkit (`issue #1184`). |
 | [`semgrep/semgrep`](https://github.com/semgrep/semgrep) | **18.2k★** | [#11670](https://github.com/semgrep/semgrep/pull/11670) | `OPEN` | Authored Go SQL injection static-analysis taint rule covering `GORM Raw()` + `query.Get` + `fmt.Sprintf`. |
 | [`golang/tools`](https://github.com/golang/tools) | **8.0k★** | [#645](https://github.com/golang/tools/pull/645) | `OPEN` | Guarded `gopls` `ExtractToNewFile` refactoring handler against panic/crash on invalid AST bounds. |
 | [`nteract/papermill`](https://github.com/nteract/papermill) | **6.5k★** | [#879](https://github.com/nteract/papermill/pull/879) | `OPEN` | Fixed CLI parameter parsing when values contain `=` delimiters. |
-| [`autokey/autokey`](https://github.com/autokey/autokey) | **3.9k★** | [#1168](https://github.com/autokey/autokey/pull/1168) | `MERGED` | Cleaned debug stdout calls left in `UnityLauncher.rebuild_menu`. |
-| [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | **3.3k★** | [#72](https://github.com/openags/paper-search-mcp/pull/72), [#85](https://github.com/openags/paper-search-mcp/pull/85) | `MERGED` | Hardened Semantic Scholar `None` `fieldsOfStudy` handling and replaced bare exception catches in `iacr.py`. |
-| [`thepowersgang/mrustc`](https://github.com/thepowersgang/mrustc) | **2.6k★** | [#413](https://github.com/thepowersgang/mrustc/pull/413) | `MERGED` | Replaced deprecated bare string exceptions in alternative Rust compiler `demangle.py`. |
+| [`autokey/autokey`](https://github.com/autokey/autokey) | **3.9k★** | [#1168](https://github.com/autokey/autokey/pull/1168) | `MERGED` | Cleaned leftover debug `print()` calls in `UnityLauncher.rebuild_menu`. |
+| [`openags/paper-search-mcp`](https://github.com/openags/paper-search-mcp) | **3.3k★** | [#72](https://github.com/openags/paper-search-mcp/pull/72), [#85](https://github.com/openags/paper-search-mcp/pull/85) | `MERGED` | Hardened Semantic Scholar `None` `fieldsOfStudy` handling and replaced bare `except:` catches in `iacr.py`. |
+| [`thepowersgang/mrustc`](https://github.com/thepowersgang/mrustc) | **2.6k★** | [#413](https://github.com/thepowersgang/mrustc/pull/413) | `MERGED` | Replaced deprecated bare string exception raises in alternative Rust compiler `demangle.py`. |
 | [`huggingface/lighteval`](https://github.com/huggingface/lighteval) | **2.6k★** | [#1236](https://github.com/huggingface/lighteval/pull/1236) | `OPEN` | Fixed out-of-bounds `IndexError` in `Doc.get_golds()` evaluation path. |
 | [`bugsink/bugsink`](https://github.com/bugsink/bugsink) | **2.2k★** | [#382](https://github.com/bugsink/bugsink/pull/382) | `MERGED` | Fixed stacktrace module name/version collision layout via wrap guards. |
 | [`HuangOwen/Awesome-LLM-Compression`](https://github.com/HuangOwen/Awesome-LLM-Compression) | **1.9k★** | [#196](https://github.com/HuangOwen/Awesome-LLM-Compression/pull/196) | `MERGED` | Indexed **MAPLE** into the canonical LLM compression literature repository. |
+| [`rmartin16/qbittorrent-api`](https://github.com/rmartin16/qbittorrent-api) | **518★** | [#627](https://github.com/rmartin16/qbittorrent-api/pull/627), [#628](https://github.com/rmartin16/qbittorrent-api/pull/628) | `MERGED` | Fixed qBittorrent client API code syntax examples and `rss_move_item` docstring contracts. |
 | [`kaanozhan/Frame`](https://github.com/kaanozhan/Frame) | **462★** | [#58](https://github.com/kaanozhan/Frame/pull/58) | `MERGED` | Patched Stored/DOM XSS in markdown preview and plugin install command execution. |
 | [`ggml-org/llama.cpp`](https://github.com/ggml-org/llama.cpp) | **100k+★** | [#31894](https://github.com/ggml-org/llama.cpp/discussions/31894) | `SHOWCASE` | Community showcase running Sub-5GB Gemma 4 26B & DeepSeek-V2-Lite 100% in VRAM. |
 
@@ -286,6 +304,15 @@ Sorted strictly by upstream repository scale/adoption (`stars`):
 | # | Stars | Upstream Repository | PR | Title |
 |:---:|:---:|:---|:---:|:---|
 {all_merged_rows}
+
+</details>
+
+<details>
+<summary><strong>Full Ledger of All {len(all_other_prs)} Open & Submitted Upstream PRs ({len(open_prs)} Open + {len(submitted_prs)} Submitted, Sorted by Stars)</strong></summary>
+
+| # | Stars | Upstream Repository | PR | State | Title |
+|:---:|:---:|:---|:---:|:---:|:---|
+{all_other_rows}
 
 </details>
 
@@ -343,12 +370,15 @@ checks = [
     ("builds-light.svg", (ASSETS / "builds-light.svg").read_text(encoding="utf-8")),
 ]
 
-import xml.etree.ElementTree as ET
+import hashlib, re, xml.etree.ElementTree as ET
+BLOCKED_HASHES = {
+    "2e2ba959a0596127", "44825613610ce819", "861962f69e1f68fe",
+    "9cfed3d1e805949a", "a15e222e9d3f838f", "d25f022890ad18e4",
+}
 for check_name, content in checks:
     assert "\u2014" not in content and "\u2013" not in content, f"Em/en dash detected in {check_name}"
-    low = content.lower()
-    for bad in ("bais", "buyer-acquisition", "middleout-lattice-internal", "sentience-final", "hive-fixes", "qwen4-maple"):
-        assert bad not in low, f"Forbidden leak {bad} detected in {check_name}"
+    for tok in set(re.findall(r"[a-z0-9-]+", content.lower())):
+        assert hashlib.sha256(tok.encode()).hexdigest()[:16] not in BLOCKED_HASHES, f"Forbidden token in {check_name}"
     if check_name.endswith(".svg"):
         ET.fromstring(content)
 
